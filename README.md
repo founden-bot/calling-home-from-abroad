@@ -136,3 +136,10 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 | [Jamaica](https://internationalcall.co/call/from-abroad/jamaica) | 9 | National Commercial Bank (NCB), Tax Administration Jamaica (TAJ), PICA (Passport, Immigration and Citizenship Agency), JN Bank |
 | [Trinidad and Tobago](https://internationalcall.co/call/from-abroad/trinidad-and-tobago) | 4 | National Insurance Board (NIB), Ministry of Foreign and CARICOM Affairs, JMMB Bank, Digicel Trinidad and Tobago |
 | [Guyana](https://internationalcall.co/call/from-abroad/guyana) | 6 | Guyana Revenue Authority (GRA), Ministry of Foreign Affairs, GBTI, Citizens Bank Guyana, ... |
+## Live REST API, Embeddable Widget, Browser Extension & MCP Server
+
+- **Free REST API & OpenAPI 3.1 (CORS enabled, no API key)**: [internationalcall.co/docs/api](https://internationalcall.co/docs/api) (`/api/v1/lookup`, `/api/v1/dialing`, `/api/v1/rates`, `/openapi.json`)
+- **Remote MCP Server for AI Assistants**: `https://internationalcall.co/api/mcp` ([founden-bot/internationalcall-mcp](https://github.com/founden-bot/internationalcall-mcp))
+- **Embeddable Directory Widget for Publishers (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed)
+- **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [internationalcall.co/extension](https://internationalcall.co/extension) ([founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension))
+- **Data-Only Travel eSIM Calling Guide & Calculator**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim) ([Hugging Face Space](https://huggingface.co/spaces/internationalcall/data-only-esim-call-calculator))
