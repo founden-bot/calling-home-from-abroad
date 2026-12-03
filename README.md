@@ -143,3 +143,16 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - **Embeddable Directory Widget for Publishers (CC BY 4.0)**: [internationalcall.co/embed](https://internationalcall.co/embed)
 - **Click-to-Call Browser Extension (Chrome, Edge, Firefox)**: [internationalcall.co/extension](https://internationalcall.co/extension) ([founden-bot/internationalcall-browser-extension](https://github.com/founden-bot/internationalcall-browser-extension))
 - **Data-Only Travel eSIM Calling Guide & Calculator**: [internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim) ([Hugging Face Space](https://huggingface.co/spaces/internationalcall/data-only-esim-call-calculator))
+
+
+## Dedicated overseas calling guides
+
+- [Call the IRS from abroad (+1 267-941-1000)](https://internationalcall.co/call/irs-from-abroad)
+- [Call USCIS from outside the US (+1 212-620-3418)](https://internationalcall.co/call/uscis-from-abroad)
+- [Call Social Security & Medicare from abroad](https://internationalcall.co/call/social-security-from-abroad)
+- [Call HMRC from abroad (+44 overseas numbers)](https://internationalcall.co/call/hmrc-from-abroad)
+- [Call UK State Pension & DWP International Pension Centre](https://internationalcall.co/call/dwp-pension-from-abroad)
+- [Call the CRA & Service Canada from abroad](https://internationalcall.co/call/cra-from-abroad)
+- [Call the ATO & Centrelink from overseas (+61 numbers)](https://internationalcall.co/call/ato-centrelink-from-abroad)
+- [Make phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
+- [Call a landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
