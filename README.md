@@ -9,6 +9,18 @@ The phone numbers that banks, tax offices, pension and benefits agencies, immigr
 - Archived with a DOI on Zenodo: [10.5281/zenodo.24369439](https://doi.org/10.5281/zenodo.24369439). The live directory, kept current, is at [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad); the same records as a file: [JSON](https://internationalcall.co/call/from-abroad/data) or [CSV](https://internationalcall.co/call/from-abroad/data?format=csv).
 - Generated 2026-11-30. Numbers change: check the `source` before relying on one.
 
+## Current directory and embed
+
+The versioned files below reflect their November snapshot. The [live directory](https://internationalcall.co/call/from-abroad?utm_source=github-dataset&utm_medium=referral&utm_campaign=official-numbers) and the [December Hugging Face snapshot](https://huggingface.co/datasets/internationalcall/official-numbers-for-callers-abroad) cover 1,734 numbers across 113 countries as of 3 December 2026.
+
+To put a live lookup into a study-abroad, relocation or travel guide, open the [interactive directory](https://huggingface.co/spaces/internationalcall/call-home-from-abroad), run a search and choose **Embed this lookup**. This example starts with UK government contacts:
+
+```html
+<iframe title="UK government numbers for callers abroad"
+        src="https://internationalcall-call-home-from-abroad.static.hf.space/index.html?embed=1&amp;kind=government&amp;q=United+Kingdom"
+        width="100%" height="520" style="border:0" loading="lazy"></iframe>
+```
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it, with credit to "InternationalCall.co" and a link to https://internationalcall.co/call/from-abroad.
