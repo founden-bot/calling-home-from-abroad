@@ -2,9 +2,9 @@
 
 The phone numbers that banks, tax offices, pension and benefits agencies, immigration services, consulates, airlines and other organisations publish **for people calling from outside their country**, because their usual domestic hotline (a short code, a toll-free 0800 or 1-800 number) usually does not connect from abroad.
 
-**2,444 lines from 170 countries.** Every line was read on the organisation's own website, and each record keeps that source and the date it was read.
+**2,597 lines from 170 countries.** Every line was read on the organisation's own website, and each record keeps that source and the date it was read.
 
-- `calling-home-from-abroad.csv` and `calling-home-from-abroad.json`: the same 2,444 records.
+- `calling-home-from-abroad.csv` and `calling-home-from-abroad.json`: the same 2,597 records.
 - Fields: `country`, `iso2`, `organisation`, `line` (what the line is for), `kind`, `number` (as the organisation writes it), `e164`, `hours` (as published), `timeZone` (of those hours), `note` (what a caller abroad needs to know), `source` (the organisation's page), `readOn`, `page` (the country's directory page), `organisationPage` (the organisation's own page, with the hours in the reader's own time), `testCallConnectedOn` (the day a test call to the number was answered, empty when not tested) and `reachableFromPhoneAbroad` (`no` for a US or Canadian ordinary toll-free number, which a phone outside North America usually cannot reach).
 - Archived with a DOI on Zenodo: [10.5281/zenodo.24369439](https://doi.org/10.5281/zenodo.24369439). The live directory, kept current, is at [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad); the same records as a file: [JSON](https://internationalcall.co/call/from-abroad/data) or [CSV](https://internationalcall.co/call/from-abroad/data?format=csv).
 - Generated 2026-12-07. Numbers change: check the `source` before relying on one.
@@ -27,7 +27,7 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 
 ## New in this copy (7 December 2026)
 
-1,365 lines added since the copy of 30 November 2026, each read on its own website, including 79 new countries (American Samoa, Andorra, Angola, Anguilla, Aruba, Bahamas, Bahrain, Barbados, Benin, Bermuda, Bhutan, Botswana, British Virgin Islands, Brunei, Cambodia, Cape Verde, Cayman Islands, China, Costa Rica, Djibouti, Dominica, Eswatini, Faroe Islands, Fiji, French Polynesia, Gibraltar, Greece, Grenada, Guam, Guernsey, Iceland, Iraq, Isle of Man, Jersey, Lesotho, Liberia, Libya, Liechtenstein, Luxembourg, Macau, Mali, Malta, Marshall Islands, Martinique, Mauritius, Mayotte, Mongolia, Montenegro, Mozambique, Myanmar, Namibia, New Caledonia, Nicaragua, Northern Mariana Islands, Oman, Palau, Palestine, Panama, Paraguay, Puerto Rico, Rwanda, Réunion, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Sint Maarten, Slovenia, Sudan, Suriname, Tajikistan, Tanzania, Timor-Leste, Togo, Turks and Caicos Islands, U.S. Virgin Islands, Uganda, Zambia, Zimbabwe).
+1,518 lines added since the copy of 30 November 2026, each read on its own website, including 79 new countries (American Samoa, Andorra, Angola, Anguilla, Aruba, Bahamas, Bahrain, Barbados, Benin, Bermuda, Bhutan, Botswana, British Virgin Islands, Brunei, Cambodia, Cape Verde, Cayman Islands, China, Costa Rica, Djibouti, Dominica, Eswatini, Faroe Islands, Fiji, French Polynesia, Gibraltar, Greece, Grenada, Guam, Guernsey, Iceland, Iraq, Isle of Man, Jersey, Lesotho, Liberia, Libya, Liechtenstein, Luxembourg, Macau, Mali, Malta, Marshall Islands, Martinique, Mauritius, Mayotte, Mongolia, Montenegro, Mozambique, Myanmar, Namibia, New Caledonia, Nicaragua, Northern Mariana Islands, Oman, Palau, Palestine, Panama, Paraguay, Puerto Rico, Rwanda, Réunion, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Sint Maarten, Slovenia, Sudan, Suriname, Tajikistan, Tanzania, Timor-Leste, Togo, Turks and Caicos Islands, U.S. Virgin Islands, Uganda, Zambia, Zimbabwe).
 
 - [United Kingdom](https://internationalcall.co/call/from-abroad/united-kingdom): HMRC, Lloyds Bank, Nationwide, Bank of Scotland, Royal Bank of Scotland, Scottish Widows, Scottish Widows Bank, American Express, Barclaycard, Personal Independence Payment (PIP), British Airways, Virgin Atlantic and 17 more
 - [United States](https://internationalcall.co/call/from-abroad/united-states): Bank of America, Mastercard, Military OneSource, FDIC, National Archives (NARA), BMO, TIAA, BECU, Andrews Federal Credit Union, SDFCU, Tinker Federal Credit Union, BluPeak Credit Union and 25 more
@@ -48,42 +48,56 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [China](https://internationalcall.co/call/from-abroad/china): Bank of China, China Construction Bank, Agricultural Bank of China, China Merchants Bank, Ping An Bank, China CITIC Bank, ICBC, Hainan Airlines, China Southern Airlines, China Eastern Airlines, Industrial Bank, Bank of Ningbo
 - [Canada](https://internationalcall.co/call/from-abroad/canada): CIBC, Canada Life, Canadian Tire Bank, PC Financial, Vancity, Ontario Blue Cross, Saskatchewan Blue Cross, iA Financial Group, Toronto Hydro, Hydro Ottawa, OMERS, Manitoba Blue Cross and 1 more
 - [Switzerland](https://internationalcall.co/call/from-abroad/switzerland): Zurich Insurance Switzerland, AXA Switzerland, Mobiliar, Helsana, SBB, TCS, Vaudoise Assurances, Sympany, KPT, UBS Switzerland, CSS Versicherung, SWICA and 2 more
+- [Moldova](https://internationalcall.co/call/from-abroad/moldova): ProCredit Bank Moldova, Intesa Sanpaolo Bank Moldova, EuroCreditBank, Moldcell, Orange Moldova, Moldtelecom, Ministry of Foreign Affairs (MAE), Air Moldova, Premier Energy, Moldovagaz, Energbank, StarNet
+- [Ukraine](https://internationalcall.co/call/from-abroad/ukraine): monobank, Sense Bank, Oschadbank, OTP Bank (Ukraine), Ministry of Foreign Affairs of Ukraine, Vodafone Ukraine, Ukrzaliznytsia, State Migration Service of Ukraine (ДМС), Sky Bank, Alliance Bank, Credit Agricole Bank (Ukraine), VST bank and 4 more
 - [South Africa](https://internationalcall.co/call/from-abroad/south-africa): Absa, Nedbank, Discovery Bank, South African Airways, FNB, Discovery Health, Discovery Vitality, Discovery Invest, Liberty, GoTyme Bank, Sanlam
+- [Czechia](https://internationalcall.co/call/from-abroad/czechia): ČSOB, MONETA Money Bank, O2 Czech Republic, UniCredit Bank Czech Republic, mBank, ČSSZ (Czech Social Security Administration), Ministry of Foreign Affairs (MZV), Prague Airport (Letiště Praha), OZP (Oborová zdravotní pojišťovna), VoZP (Vojenská zdravotní pojišťovna), ČPZP (Česká průmyslová zdravotní pojišťovna), ČÚZK (Czech Office for Surveying, Mapping and Cadastre)
+- [Slovenia](https://internationalcall.co/call/from-abroad/slovenia): ZPIZ (Pension and Disability Insurance Institute), NLB, OTP banka, Ministry of Foreign and European Affairs, ZZZS (Health Insurance Institute of Slovenia), Telekom Slovenije, Telemach Slovenija, Zavarovalnica Triglav, Generali Slovenija, Vzajemna (health insurer), Zavarovalnica Sava, Sparkasse banka
 - [Sri Lanka](https://internationalcall.co/call/from-abroad/sri-lanka): DFCC Bank, NDB (National Development Bank), Nations Trust Bank, Cargills Bank, Amana Bank, SriLankan Airlines, Union Bank, National Savings Bank (NSB), Standard Chartered Sri Lanka, LB Finance, Employees' Provident Fund (EPF), Hutch and 3 more
 - [Taiwan](https://internationalcall.co/call/from-abroad/taiwan): China Airlines, Cathay United Bank, Taipei Fubon Bank, First Commercial Bank, Mega Bank, SinoPac Bank, EVA Air, STARLUX Airlines, Shin Kong Bank, Land Bank of Taiwan, Chunghwa Post, Taiwan Cooperative Bank and 1 more
 - [Philippines](https://internationalcall.co/call/from-abroad/philippines): PSBank, Maybank Philippines, HSBC Philippines, Standard Chartered Philippines, Manulife Philippines, AXA Philippines, Insular Life (InLife), AIA Philippines, Bank of Commerce, PBCOM, Philippine National Bank (PNB), Philippine Airlines and 2 more
 - [Guam](https://internationalcall.co/call/from-abroad/guam): Bank of Guam, BankPacific, DOCOMO PACIFIC, GTA, Guam Waterworks Authority, Guam Power Authority, Guam Memorial Hospital Authority, Department of Revenue and Taxation, Guam Department of Labor
+- [Hungary](https://internationalcall.co/call/from-abroad/hungary): Magyar Telekom, One Hungary, Erste Bank Hungary, K&H Bank, Magyar Posta, NEAK (National Health Insurance Fund), UniCredit Bank Hungary, Yettel Hungary, CIB Bank, Allianz Hungária, Groupama Biztosító, Generali Biztosító
 - [Greece](https://internationalcall.co/call/from-abroad/greece): Alpha Bank, Piraeus Bank, Eurobank, National Bank of Greece, Aegean Airlines, Nova, Vodafone Greece, PPC (DEI), Hellenic Train, Cosmote (Telekom)
+- [Egypt](https://internationalcall.co/call/from-abroad/egypt): Banque Misr, Banque du Caire, QNB Egypt, Emirates NBD Egypt, Credit Agricole Egypt, ADIB Egypt, Arab African International Bank (AAIB), Al Baraka Bank Egypt, National Bank of Kuwait Egypt (NBK Egypt), Vodafone Egypt, Orange Egypt, Faisal Islamic Bank of Egypt and 2 more
+- [Romania](https://internationalcall.co/call/from-abroad/romania): CNPP (Casa Națională de Pensii Publice), CEC Bank, ING Bank Romania, Banca Transilvania, Raiffeisen Bank Romania, Patria Bank, TAROM, Exim Banca Românească, ENGIE Romania, E.ON Romania
+- [Jordan](https://internationalcall.co/call/from-abroad/jordan): Jordan Kuwait Bank, Cairo Amman Bank, Jordan Islamic Bank, Royal Jordanian, Bank al Etihad, Civil Status and Passports Department, Orange Jordan, Zain Jordan, Jordan Commercial Bank, Safwa Islamic Bank, Ministry of Interior, Housing Bank (Iskan)
+- [Nigeria](https://internationalcall.co/call/from-abroad/nigeria): Union Bank, Wema Bank, Sterling Bank, Glo (Globacom), National Health Insurance Authority (NHIA), Keystone Bank, Leadway Assurance, ARM (Asset & Resource Management), IBEDC (Ibadan Electricity Distribution), Polaris Bank, OPay
+- [Kenya](https://internationalcall.co/call/from-abroad/kenya): KCB Bank Kenya, Diamond Trust Bank (DTB), Absa Bank Kenya, I&M Bank, Kenya Power (KPLC), Sidian Bank, Gulf African Bank, Faulu Bank, Madison Insurance, Prime Bank Kenya
 - [Uzbekistan](https://internationalcall.co/call/from-abroad/uzbekistan): Agrobank, SQB, National Bank of Uzbekistan, Xalq Banki, Mobiuz, Uzbekistan Airways, Trustbank, TBC Bank Uzbekistan, Aloqabank, Infinbank, Anorbank, Click and 1 more
 - [Austria](https://internationalcall.co/call/from-abroad/austria): Austrian Airlines, HoT, ASFINAG, Generali Österreich, Allianz Österreich, Helvetia Österreich, VKB-Bank, ÖBB, Oberbank, bank99
+- [Saudi Arabia](https://internationalcall.co/call/from-abroad/saudi-arabia): STC, Arab National Bank (ANB), Bank Albilad, Saudi National Bank (SNB), Al Rajhi Bank, Zain KSA, flynas, SAB
 - [Pakistan](https://internationalcall.co/call/from-abroad/pakistan): Overseas Pakistanis Foundation (OPF), Soneri Bank, Pakistan Post, Overseas Employment Corporation (OEC), HBL (Habib Bank), Askari Bank, Faysal Bank, HabibMetro Bank, easypaisa, Pakistan International Airlines (PIA), Telenor Pakistan, Sui Northern Gas Pipelines (SNGPL)
+- [Mexico](https://internationalcall.co/call/from-abroad/mexico): Banco Azteca, BanCoppel, Nu México, Aeroméxico, Afirme, Stori, GNP Seguros, Banorte, Banregio, Viva Aerobus
+- [Brazil](https://internationalcall.co/call/from-abroad/brazil): Azul, Banco Inter, Sicoob, Banrisul, BRB (Banco de Brasília), Santander Brasil, LATAM Brasil, Vivo
 - [Aruba](https://internationalcall.co/call/from-abroad/aruba): Aruba Bank, RBC Royal Bank, Banco di Seguro Social Aruba (SVb), Departamento di Impuesto (Aruba Tax Department), Algemene Ziektekosten Verzekering (AZV), SETAR, Digicel Aruba, Elmar, WEB Aruba
 - [Slovakia](https://internationalcall.co/call/from-abroad/slovakia): Tatra banka, Poštová banka, Prima banka, UniCredit Bank Slovakia, mBank Slovensko, ČSOB, ZSSK (Slovak railways), Union poistovna, Allianz Slovensko, Slovensko.sk
-- [Kenya](https://internationalcall.co/call/from-abroad/kenya): KCB Bank Kenya, Diamond Trust Bank (DTB), Absa Bank Kenya, I&M Bank, Kenya Power (KPLC), Sidian Bank, Gulf African Bank, Faulu Bank, Madison Insurance
+- [Croatia](https://internationalcall.co/call/from-abroad/croatia): HZZO (health insurance), Erste Bank, Zagrebačka banka, Croatia Airlines, Ministry of Foreign and European Affairs, Porezna uprava (Tax Administration), Hrvatska poštanska banka (HPB), KentBank, Ministry of the Interior (MUP), Istarska kreditna banka Umag (IKB)
+- [Bulgaria](https://internationalcall.co/call/from-abroad/bulgaria): UBB (United Bulgarian Bank), UniCredit Bulbank, Yettel Bulgaria, A1 Bulgaria, Bulgaria Air, Postbank (Eurobank Bulgaria), Ministry of Foreign Affairs, NHIF (National Health Insurance Fund), Ministry of the Interior (MVR)
 - [South Korea](https://internationalcall.co/call/from-abroad/south-korea): Shinhan Bank, Korean Air, Citibank Korea, Lotte Card, Woori Card, Kyobo Life Insurance, LG U+, NH NongHyup Card, KT Skylife
 - [Malaysia](https://internationalcall.co/call/from-abroad/malaysia): Maybank, RHB Bank, Public Bank, Hong Leong Bank, AmBank, TNG eWallet, Bank Muamalat, Bank Simpanan Nasional (BSN), CelcomDigi
 - [Colombia](https://internationalcall.co/call/from-abroad/colombia): Bancolombia, DIAN, BBVA Colombia, Banco AV Villas, Banco Caja Social, Porvenir, Skandia, DAVIbank (Scotiabank Colpatria), Banco de Occidente
-- [Czechia](https://internationalcall.co/call/from-abroad/czechia): ČSOB, MONETA Money Bank, O2 Czech Republic, UniCredit Bank Czech Republic, mBank, ČSSZ (Czech Social Security Administration), Ministry of Foreign Affairs (MZV)
-- [Hungary](https://internationalcall.co/call/from-abroad/hungary): Magyar Telekom, One Hungary, Erste Bank Hungary, K&H Bank, Magyar Posta, NEAK (National Health Insurance Fund), UniCredit Bank Hungary, Yettel Hungary
+- [Argentina](https://internationalcall.co/call/from-abroad/argentina): Santander Argentina, Banco Galicia, BBVA Argentina, Aerolíneas Argentinas, Personal (Telecom Argentina), Claro Argentina, OSDE, Banco Macro
+- [Peru](https://internationalcall.co/call/from-abroad/peru): BCP (Banco de Crédito del Perú), SUNAT, Mibanco, Pacífico Seguros, Banco de la Nación, AFP Integra, RENIEC, EsSalud, SBS, SUNARP, SUNEDU
 - [Norway](https://internationalcall.co/call/from-abroad/norway): Norwegian, Vipps, Fremtind Forsikring, If Skadeforsikring, SpareBank 1 Sør-Norge, SpareBank 1 Østlandet, SpareBank 1 Nord-Norge, SpareBank 1 Østfold Akershus, SpareBank 1 Ringerike Hadeland, SpareBank 1 Nordmøre
 - [United Arab Emirates](https://internationalcall.co/call/from-abroad/united-arab-emirates): RAKBANK, Commercial Bank of Dubai (CBD), Sharjah Islamic Bank (SIB), Emirates, Mashreq, du
-- [Nigeria](https://internationalcall.co/call/from-abroad/nigeria): Union Bank, Wema Bank, Sterling Bank, Glo (Globacom), National Health Insurance Authority (NHIA), Keystone Bank, Leadway Assurance, ARM (Asset & Resource Management), IBEDC (Ibadan Electricity Distribution)
-- [Slovenia](https://internationalcall.co/call/from-abroad/slovenia): ZPIZ (Pension and Disability Insurance Institute), NLB, OTP banka, Ministry of Foreign and European Affairs, ZZZS (Health Insurance Institute of Slovenia), Telekom Slovenije, Telemach Slovenija, Zavarovalnica Triglav
-- [Bulgaria](https://internationalcall.co/call/from-abroad/bulgaria): UBB (United Bulgarian Bank), UniCredit Bulbank, Yettel Bulgaria, A1 Bulgaria, Bulgaria Air, Postbank (Eurobank Bulgaria), Ministry of Foreign Affairs
-- [Moldova](https://internationalcall.co/call/from-abroad/moldova): ProCredit Bank Moldova, Intesa Sanpaolo Bank Moldova, EuroCreditBank, Moldcell, Orange Moldova, Moldtelecom
-- [Jordan](https://internationalcall.co/call/from-abroad/jordan): Jordan Kuwait Bank, Cairo Amman Bank, Jordan Islamic Bank, Royal Jordanian, Bank al Etihad, Civil Status and Passports Department, Orange Jordan, Zain Jordan
-- [Ghana](https://internationalcall.co/call/from-abroad/ghana): SSNIT, Ecobank Ghana, Telecel Ghana, GTBank Ghana, Republic Bank Ghana, National Identification Authority (NIA), First Atlantic Bank, Consolidated Bank Ghana (CBG), Databank
+- [Ghana](https://internationalcall.co/call/from-abroad/ghana): SSNIT, Ecobank Ghana, Telecel Ghana, GTBank Ghana, Republic Bank Ghana, National Identification Authority (NIA), First Atlantic Bank, Consolidated Bank Ghana (CBG), Databank, Students Loan Trust Fund (SLTF)
+- [Montenegro](https://internationalcall.co/call/from-abroad/montenegro): CKB (OTP banka Montenegro), NLB Banka Montenegro, Crnogorski Telekom, Prva banka Crne Gore, Addiko Bank Montenegro, Montenegro Airlines, Fond PIO Crne Gore, Ministry of Foreign Affairs (Montenegro), Wiener Städtische osiguranje Montenegro
+- [Turkey](https://internationalcall.co/call/from-abroad/turkey): Halkbank, Turkcell, Social Security Institution (SGK), TEB, Turkish Airlines, e-Devlet Kapısı (turkiye.gov.tr), PTT (Posta ve Telgraf Teşkilatı), Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü (NVİ), Enpara
+- [Morocco](https://internationalcall.co/call/from-abroad/morocco): Orange Maroc, Royal Air Maroc, Wafa Assurance, ONEE (electricity and drinking water), inwi, Attijariwafa bank, Maroc Telecom
 - [Thailand](https://internationalcall.co/call/from-abroad/thailand): Thai Airways, Bangkok Airways, True, dtac, Social Security Office, Kiatnakin Phatra Bank (KKP), TISCO Bank, KTC (Krungthai Card), Government Housing Bank (GHB)
 - [Vietnam](https://internationalcall.co/call/from-abroad/vietnam): ACB, OCB, SeABank, Shinhan Bank Vietnam, Standard Chartered Vietnam, HSBC Vietnam, Vietjet
 - [Indonesia](https://internationalcall.co/call/from-abroad/indonesia): BNI (Bank Negara Indonesia), Garuda Indonesia, Maybank Indonesia, Panin Bank, Bank Mega, Bank Jago, Kemlu (Ministry of Foreign Affairs), HSBC Indonesia
-- [Mexico](https://internationalcall.co/call/from-abroad/mexico): Banco Azteca, BanCoppel, Nu México, Aeroméxico, Afirme, Stori, GNP Seguros
-- [Peru](https://internationalcall.co/call/from-abroad/peru): BCP (Banco de Crédito del Perú), SUNAT, Mibanco, Pacífico Seguros, Banco de la Nación, AFP Integra, RENIEC, EsSalud, SBS
+- [Paraguay](https://internationalcall.co/call/from-abroad/paraguay): Itaú, Banco Continental, Cancillería, Banco Atlas, COPACO, Banco Sudameris, Banco Familiar, Dirección General de Migraciones, ESSAP
 - [Fiji](https://internationalcall.co/call/from-abroad/fiji): FRCS, Fiji National Provident Fund, BSP, ANZ Fiji, Westpac Fiji, Ministry of Immigration, Digicel Fiji
 - [Portugal](https://internationalcall.co/call/from-abroad/portugal): Caixa Geral de Depósitos, Segurança Social, Banco Montepio, Bankinter Portugal, TAP Air Portugal, EDP, Fidelidade, Banco CTT
 - [Liechtenstein](https://internationalcall.co/call/from-abroad/liechtenstein): LLB (Liechtensteinische Landesbank), VP Bank
-- [Croatia](https://internationalcall.co/call/from-abroad/croatia): HZZO (health insurance), Erste Bank, Zagrebačka banka, Croatia Airlines, Ministry of Foreign and European Affairs, Porezna uprava (Tax Administration), Hrvatska poštanska banka (HPB), KentBank
 - [Iceland](https://internationalcall.co/call/from-abroad/iceland): Skatturinn, Tryggingastofnun, Landsbankinn, Arion banki, Íslandsbanki, VÍS, Lifa lífeyrissjóður, TM
-- [Saudi Arabia](https://internationalcall.co/call/from-abroad/saudi-arabia): STC, Arab National Bank (ANB), Bank Albilad, Saudi National Bank (SNB), Al Rajhi Bank, Zain KSA
+- [Lebanon](https://internationalcall.co/call/from-abroad/lebanon): Bank Audi, BBAC, Credit Libanais, Whish Money, Alfa, Touch, Ogero, Middle East Airlines (MEA)
+- [Qatar](https://internationalcall.co/call/from-abroad/qatar): QNB, Qatar Islamic Bank (QIB), AlRayan Bank, Qatar Airways, Kahramaa (electricity and water), General Tax Authority (GTA), Vodafone Qatar, Qatar Post
+- [Iraq](https://internationalcall.co/call/from-abroad/iraq): Trade Bank of Iraq (TBI), Kurdistan International Islamic Bank (KIIB), Qi Card, Ashur International Bank, Iraqi Islamic Bank, Asiacell
+- [Bahrain](https://internationalcall.co/call/from-abroad/bahrain): National Bank of Bahrain (NBB), BBK, Bahrain Islamic Bank (BisB), Electricity and Water Authority (EWA), Gulf Air, Social Insurance Organization (SIO), SICO
+- [Oman](https://internationalcall.co/call/from-abroad/oman): Royal Oman Police (eVisa), Bank Muscat, Bank Dhofar, Ooredoo Oman, Sohar International, National Bank of Oman (NBO), Bank Nizwa
 - [Zambia](https://internationalcall.co/call/from-abroad/zambia): Stanbic Bank Zambia, Zambia Revenue Authority (ZRA), Zambia Department of Immigration, MTN Zambia, First National Bank Zambia, Airtel Zambia, ZESCO
 - [Hong Kong](https://internationalcall.co/call/from-abroad/hong-kong): Bank of East Asia, AIA Hong Kong, csl, HK Electric, FWD Hong Kong
 - [Macau](https://internationalcall.co/call/from-abroad/macau): Identification Services Bureau (DSI), Financial Services Bureau (DSF), Tai Fung Bank, Macao Government Tourism Office, Macau International Airport, Public Security Police Force (CPSP), Transport Bureau (DSAT)
@@ -92,37 +106,33 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [Bermuda](https://internationalcall.co/call/from-abroad/bermuda): Butterfield, Clarien Bank, Digicel Bermuda, BELCO (Bermuda Electric Light Company), Office of the Tax Commissioner, Department of Immigration
 - [Sint Maarten](https://internationalcall.co/call/from-abroad/sint-maarten): SZV (Social and Health Insurance), Orco Bank, RBC Royal Bank, Windward Islands Bank (WIB), NV GEBE, Telem, Princess Juliana International Airport
 - [Andorra](https://internationalcall.co/call/from-abroad/andorra): MoraBanc, Creand (Crèdit Andorrà), Andbank, CASS (Caixa Andorrana de Seguretat Social)
-- [Montenegro](https://internationalcall.co/call/from-abroad/montenegro): CKB (OTP banka Montenegro), NLB Banka Montenegro, Crnogorski Telekom, Prva banka Crne Gore, Addiko Bank Montenegro, Montenegro Airlines, Fond PIO Crne Gore
-- [Romania](https://internationalcall.co/call/from-abroad/romania): Banca Transilvania, Raiffeisen Bank Romania, Patria Bank, TAROM, Exim Banca Românească
-- [Ukraine](https://internationalcall.co/call/from-abroad/ukraine): monobank, Sense Bank, Oschadbank, OTP Bank (Ukraine), Ministry of Foreign Affairs of Ukraine, Vodafone Ukraine, Ukrzaliznytsia
-- [Egypt](https://internationalcall.co/call/from-abroad/egypt): Banque Misr, Banque du Caire, QNB Egypt, Emirates NBD Egypt, Credit Agricole Egypt, Vodafone Egypt, Orange Egypt
+- [Estonia](https://internationalcall.co/call/from-abroad/estonia): Coop Pank, Elisa Eesti, Tervisekassa (Estonian Health Insurance Fund), Riigi Infosüsteemi Amet (RIA), SK ID Solutions, Paysera
+- [Malta](https://internationalcall.co/call/from-abroad/malta): Identità, HSBC Malta, APS Bank, Epic Malta, Melita, MeDirect
+- [Israel](https://internationalcall.co/call/from-abroad/israel): Mizrahi-Tefahot Bank, Bank Leumi, EL AL Israel Airlines, First International Bank (FIBI), Discount Bank
 - [Togo](https://internationalcall.co/call/from-abroad/togo): Moov Africa Togo, Bank of Africa Togo, Coris Bank Togo, CNSS Togo, TdE (Togolaise des Eaux)
 - [Mauritius](https://internationalcall.co/call/from-abroad/mauritius): MCB, SBM, Air Mauritius, Mauritius Revenue Authority, Emtel, Central Electricity Board
 - [Singapore](https://internationalcall.co/call/from-abroad/singapore): Prudential Singapore, AIA Singapore, FWD Singapore, Singapore Airlines, Income Insurance
+- [Bosnia and Herzegovina](https://internationalcall.co/call/from-abroad/bosnia-and-herzegovina): Sparkasse Bank (Bosnia and Herzegovina), ASA Banka, Ziraat Bank BH, Union banka, BBI Bank
 - [Albania](https://internationalcall.co/call/from-abroad/albania): BKT (Banka Kombetare Tregtare), ProCredit Bank Albania, Union Bank Albania, Fibank Albania, Air Albania
 - [Denmark](https://internationalcall.co/call/from-abroad/denmark): Udbetaling Danmark (International Social Security), Nykredit, Jyske Bank, Sydbank, PFA, LB Forsikring
-- [Malta](https://internationalcall.co/call/from-abroad/malta): Identità, HSBC Malta, APS Bank, Epic Malta, Melita
-- [Israel](https://internationalcall.co/call/from-abroad/israel): Bank Leumi, EL AL Israel Airlines, First International Bank (FIBI), Discount Bank
-- [Lebanon](https://internationalcall.co/call/from-abroad/lebanon): Bank Audi, BBAC, Credit Libanais, Whish Money, Alfa, Touch
-- [Oman](https://internationalcall.co/call/from-abroad/oman): Royal Oman Police (eVisa), Bank Muscat, Bank Dhofar, Ooredoo Oman, Sohar International
+- [Latvia](https://internationalcall.co/call/from-abroad/latvia): airBaltic, Latvenergo, Rīgas ūdens, Nacionālais veselības dienests (National Health Service), Paysera, Luminor
+- [Kuwait](https://internationalcall.co/call/from-abroad/kuwait): Gulf Bank, Boubyan Bank, Burgan Bank, Kuwait Finance House (KFH), Jazeera Airways
+- [Armenia](https://internationalcall.co/call/from-abroad/armenia): ACBA Bank, Ardshinbank, Fast Bank, Araratbank, Unibank, Ucom
 - [Tanzania](https://internationalcall.co/call/from-abroad/tanzania): NMB Bank, CRDB Bank, Tanzania Revenue Authority (TRA), Vodacom Tanzania, NIDA (National Identification Authority), Air Tanzania
 - [Tajikistan](https://internationalcall.co/call/from-abroad/tajikistan): Alif Bank, Amonatbonk, Bank Eskhata, Somon Air, MegaFon Tajikistan, Tcell
 - [Cambodia](https://internationalcall.co/call/from-abroad/cambodia): ACLEDA Bank, ABA Bank, Smart Axiata, Cellcard, Canadia Bank, Metfone
-- [Brazil](https://internationalcall.co/call/from-abroad/brazil): Azul, Banco Inter, Sicoob, Banrisul, BRB (Banco de Brasília)
-- [Argentina](https://internationalcall.co/call/from-abroad/argentina): Santander Argentina, Banco Galicia, BBVA Argentina, Aerolíneas Argentinas, Personal (Telecom Argentina)
 - [Ecuador](https://internationalcall.co/call/from-abroad/ecuador): Banco del Pacífico, Cancillería, Cooperativa JEP, Cooperativa Jardín Azuayo, SRI, Registro Civil
 - [Martinique](https://internationalcall.co/call/from-abroad/martinique): CGSS Martinique, Prefecture of Martinique, CHU de Martinique, Digicel Antilles-Guyane
 - [New Caledonia](https://internationalcall.co/call/from-abroad/new-caledonia): CAFAT, OPT-NC, Aircalin
 - [San Marino](https://internationalcall.co/call/from-abroad/san-marino): Banca di San Marino, Cassa di Risparmio della Repubblica di San Marino (Carisp), Istituto per la Sicurezza Sociale (ISS), TIM San Marino
 - [Gibraltar](https://internationalcall.co/call/from-abroad/gibraltar): Gibraltar Income Tax Office, Department of Immigration and Home Affairs, Gibtelecom
-- [Bosnia and Herzegovina](https://internationalcall.co/call/from-abroad/bosnia-and-herzegovina): Sparkasse Bank (Bosnia and Herzegovina), ASA Banka, Ziraat Bank BH, Union banka
+- [Serbia](https://internationalcall.co/call/from-abroad/serbia): Erste Bank Srbija, Halkbank Srbija, Addiko Bank Srbija, Poštanska štedionica, ProCredit Banka Srbija
+- [North Macedonia](https://internationalcall.co/call/from-abroad/north-macedonia): Komercijalna banka Skopje, Ministry of Foreign Affairs and Foreign Trade, Triglav Osiguruvanje (Skopje), Sava osiguruvanje (Skopje)
 - [Sweden](https://internationalcall.co/call/from-abroad/sweden): CSN, Kronofogden, Klarna, ICA Banken, Transportstyrelsen
 - [Finland](https://internationalcall.co/call/from-abroad/finland): Nordea Finland, OP Financial Group, Danske Bank Finland, DVV, DNA
-- [Turkey](https://internationalcall.co/call/from-abroad/turkey): Turkcell, Social Security Institution (SGK), TEB, Turkish Airlines, e-Devlet Kapısı (turkiye.gov.tr)
-- [Iraq](https://internationalcall.co/call/from-abroad/iraq): Trade Bank of Iraq (TBI), Kurdistan International Islamic Bank (KIIB), Qi Card, Ashur International Bank
-- [Bahrain](https://internationalcall.co/call/from-abroad/bahrain): National Bank of Bahrain (NBB), BBK, Bahrain Islamic Bank (BisB), Electricity and Water Authority (EWA)
+- [Lithuania](https://internationalcall.co/call/from-abroad/lithuania): Swedbank Lietuva, Citadele bankas, Paysera, Sodra, Luminor
+- [Cyprus](https://internationalcall.co/call/from-abroad/cyprus): Eurobank Cyprus, Cyprus Airways, Cyta, Ancoria Bank, Cablenet
 - [Libya](https://internationalcall.co/call/from-abroad/libya): Aman Bank, Wahda Bank, Libyan Post, Telecommunications and Information Technology Company (LPTIC)
-- [Armenia](https://internationalcall.co/call/from-abroad/armenia): Ardshinbank, Fast Bank, Araratbank, Unibank, Ucom
 - [Mali](https://internationalcall.co/call/from-abroad/mali): BDM-SA, Bank of Africa Mali, EDM-SA
 - [Uganda](https://internationalcall.co/call/from-abroad/uganda): Stanbic Bank Uganda, Centenary Bank, Uganda Revenue Authority (URA), NSSF Uganda, Housing Finance Bank
 - [Zimbabwe](https://internationalcall.co/call/from-abroad/zimbabwe): Stanbic Bank Zimbabwe, CBZ Bank, Zimbabwe Revenue Authority (ZIMRA), Air Zimbabwe, FBC Bank
@@ -132,7 +142,7 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [Kazakhstan](https://internationalcall.co/call/from-abroad/kazakhstan): Alatau City Bank (formerly Jusan Bank), Altel, Eurasian Bank, Freedom Bank Kazakhstan, Nurbank
 - [Mongolia](https://internationalcall.co/call/from-abroad/mongolia): MIAT Mongolian Airlines, Khan Bank, Golomt Bank, XacBank, Arig Bank
 - [Myanmar](https://internationalcall.co/call/from-abroad/myanmar): KBZ Bank, AYA Bank, MPT, ATOM, Yoma Bank
-- [Paraguay](https://internationalcall.co/call/from-abroad/paraguay): Itaú, Banco Continental, Cancillería, Banco Atlas, COPACO
+- [Uruguay](https://internationalcall.co/call/from-abroad/uruguay): Antel, BPS, Ministerio del Interior
 - [Guatemala](https://internationalcall.co/call/from-abroad/guatemala): Banrural, Aseguradora Rural, Instituto Guatemalteco de Migración, Tigo Guatemala, INGUAT (Guatemalan Tourism Institute)
 - [British Virgin Islands](https://internationalcall.co/call/from-abroad/british-virgin-islands): BVI Electricity Corporation, Digicel BVI, Customer Service Care Centre (Government of the Virgin Islands), BVI Ports Authority
 - [Barbados](https://internationalcall.co/call/from-abroad/barbados): National Insurance and Social Security Service (NIS), Republic Bank Barbados, Scotiabank Barbados, CIBC Caribbean, Digicel Barbados
@@ -142,10 +152,8 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [Jersey](https://internationalcall.co/call/from-abroad/jersey): Revenue Jersey, Government of Jersey, Jersey Electricity, HSBC Channel Islands and Isle of Man
 - [Belgium](https://internationalcall.co/call/from-abroad/belgium): BNP Paribas Fortis, Proximus, Mutualité chrétienne (Mutas), Belfius Insurance
 - [Luxembourg](https://internationalcall.co/call/from-abroad/luxembourg): POST Luxembourg, Spuerkeess, Luxair, Caisse nationale de santé (CNS)
-- [Serbia](https://internationalcall.co/call/from-abroad/serbia): Erste Bank Srbija, Halkbank Srbija, Addiko Bank Srbija, Poštanska štedionica
 - [Faroe Islands](https://internationalcall.co/call/from-abroad/faroe-islands): Betri, Atlantic Airways
 - [Palestine](https://internationalcall.co/call/from-abroad/palestine): Arab Bank Palestine, Arab Islamic Bank, Ooredoo Palestine
-- [Qatar](https://internationalcall.co/call/from-abroad/qatar): QNB, Qatar Islamic Bank (QIB), AlRayan Bank, Qatar Airways
 - [Djibouti](https://internationalcall.co/call/from-abroad/djibouti): Djibouti Telecom, BCIMR
 - [Cape Verde](https://internationalcall.co/call/from-abroad/cape-verde): BCA, Banco Caboverdiano de Negocios, Banco Interatlantico, INPS
 - [Côte d'Ivoire](https://internationalcall.co/call/from-abroad/cote-d-ivoire): Air Côte d'Ivoire, Ecobank Côte d'Ivoire, CIE (Compagnie Ivoirienne d'Electricite), SODECI
@@ -167,9 +175,8 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [American Samoa](https://internationalcall.co/call/from-abroad/american-samoa): American Samoa Tax Office, Bluesky Communications, Territorial Bank of American Samoa
 - [Isle of Man](https://internationalcall.co/call/from-abroad/isle-of-man): Isle of Man Income Tax Division, Manx Telecom, Isle of Man Steam Packet Company
 - [Guernsey](https://internationalcall.co/call/from-abroad/guernsey): States of Guernsey, Sure Guernsey, Guernsey Post
-- [North Macedonia](https://internationalcall.co/call/from-abroad/north-macedonia): Komercijalna banka Skopje, Ministry of Foreign Affairs and Foreign Trade
-- [Cyprus](https://internationalcall.co/call/from-abroad/cyprus): Eurobank Cyprus, Cyprus Airways, Cyta
 - [Sudan](https://internationalcall.co/call/from-abroad/sudan): Sudan Airways, Zain Sudan, MTN Sudan
+- [Georgia](https://internationalcall.co/call/from-abroad/georgia): Silknet, Public Service Development Agency, Telasi
 - [Liberia](https://internationalcall.co/call/from-abroad/liberia): MTN Liberia, UBA Liberia
 - [Benin](https://internationalcall.co/call/from-abroad/benin): Bank of Africa Benin, SBEE, MTN Benin
 - [Rwanda](https://internationalcall.co/call/from-abroad/rwanda): RwandAir, Bank of Kigali, Rwanda Revenue Authority (RRA)
@@ -185,12 +192,11 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [Turks and Caicos Islands](https://internationalcall.co/call/from-abroad/turks-and-caicos-islands): Pelican Energy TCI (Turks and Caicos Islands Power Company), Scotiabank Turks and Caicos, Revenue Department
 - [Saint Vincent and the Grenadines](https://internationalcall.co/call/from-abroad/saint-vincent-and-the-grenadines): VINLEC, Bank of Saint Vincent and the Grenadines, Digicel Saint Vincent and the Grenadines
 - [Suriname](https://internationalcall.co/call/from-abroad/suriname): Hakrinbank, Surinam Airways (SLM), Surinaamsche Waterleiding Maatschappij (SWM)
-- [Georgia](https://internationalcall.co/call/from-abroad/georgia): Silknet, Public Service Development Agency
+- [Kosovo](https://internationalcall.co/call/from-abroad/kosovo): TEB Kosovo, ATK (Tax Administration of Kosovo)
 - [Kyrgyzstan](https://internationalcall.co/call/from-abroad/kyrgyzstan): Air Manas, Kompanion Bank
 - [Venezuela](https://internationalcall.co/call/from-abroad/venezuela): Bancaribe, Digitel
-- [Kuwait](https://internationalcall.co/call/from-abroad/kuwait): Boubyan Bank
 - [Senegal](https://internationalcall.co/call/from-abroad/senegal): Air Sénégal
-- [Uruguay](https://internationalcall.co/call/from-abroad/uruguay): BPS
+- [Haiti](https://internationalcall.co/call/from-abroad/haiti): Sogebank
 - [El Salvador](https://internationalcall.co/call/from-abroad/el-salvador): Ministerio de Hacienda
 
 ## Countries
