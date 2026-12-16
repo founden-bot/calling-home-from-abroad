@@ -314,3 +314,11 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - [Call the ATO & Centrelink from overseas (+61 numbers)](https://internationalcall.co/call/ato-centrelink-from-abroad)
 - [Make phone calls with a data-only travel eSIM](https://internationalcall.co/call/make-calls-with-data-only-esim)
 - [Call a landline or mobile over Wi-Fi (no SIM card)](https://internationalcall.co/call/call-landline-over-wifi)
+
+## Holiday & Winter 2026-2027 Calling Hubs
+
+- [Call Home for Christmas 2026 (live landline & mobile rates)](https://internationalcall.co/call/christmas-calls-abroad)
+- [Call Home for New Year 2027 (midnight waves & live rates)](https://internationalcall.co/call/new-year-calls-abroad)
+- [Holiday Calling Times & Office Closures (93 countries)](https://internationalcall.co/call/holidays)
+- [Airlines from Abroad](https://internationalcall.co/call/airlines-from-abroad) ([Air Canada](https://internationalcall.co/call/air-canada-from-abroad), [Turkish Airlines](https://internationalcall.co/call/turkish-airlines-from-abroad), [Delta](https://internationalcall.co/call/delta-from-abroad), [United](https://internationalcall.co/call/united-airlines-from-abroad), [British Airways](https://internationalcall.co/call/british-airways-from-abroad))
+- [Banks & Blocked Cards Abroad](https://internationalcall.co/call/lost-card-abroad) ([Navy Federal Credit Union](https://internationalcall.co/call/navy-federal-from-abroad), [Chase](https://internationalcall.co/call/chase-from-abroad), [Amex](https://internationalcall.co/call/amex-from-abroad))
