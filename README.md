@@ -2,12 +2,23 @@
 
 The phone numbers that banks, tax offices, pension and benefits agencies, immigration services, consulates, airlines and other organisations publish **for people calling from outside their country**, because their usual domestic hotline (a short code, a toll-free 0800 or 1-800 number) usually does not connect from abroad.
 
-**2,597 lines from 170 countries.** Every line was read on the organisation's own website, and each record keeps that source and the date it was read.
+**2,690 lines across 2,233 organisations in 170 countries.** Every line was read on the organisation's own website, and each record keeps that source and the date it was read.
 
 - `calling-home-from-abroad.csv` and `calling-home-from-abroad.json`: the same 2,597 records.
 - Fields: `country`, `iso2`, `organisation`, `line` (what the line is for), `kind`, `number` (as the organisation writes it), `e164`, `hours` (as published), `timeZone` (of those hours), `note` (what a caller abroad needs to know), `source` (the organisation's page), `readOn`, `page` (the country's directory page), `organisationPage` (the organisation's own page, with the hours in the reader's own time), `testCallConnectedOn` (the day a test call to the number was answered, empty when not tested) and `reachableFromPhoneAbroad` (`no` for a US or Canadian ordinary toll-free number, which a phone outside North America usually cannot reach).
 - Archived with a DOI on Zenodo: [10.5281/zenodo.24369439](https://doi.org/10.5281/zenodo.24369439). The live directory, kept current, is at [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad); the same records as a file: [JSON](https://internationalcall.co/call/from-abroad/data) or [CSV](https://internationalcall.co/call/from-abroad/data?format=csv).
 - Generated 2026-12-07. Numbers change: check the `source` before relying on one.
+
+
+## AI Assistant & MCP Access (Perplexity, Claude, ChatGPT, Mistral)
+
+Query all 2,690 verified overseas numbers and live per-minute calling rates directly inside **Perplexity, Claude, ChatGPT, Mistral Le Chat, Cursor, or VS Code** via our free, no-auth Remote MCP server (`v1.9.0`, 9 tools):
+
+- **Streamable HTTP MCP Endpoint:** `https://internationalcall.co/api/mcp`
+- **Step-by-step connector setup & shared-balance iPhone/Android apps:** https://internationalcall.co/apps
+- **Public REST API & OpenAPI 3.1:** https://internationalcall.co/docs/api
+- **Skype Credit replacement (post-May 2025) & 1-800 calling from abroad:** https://internationalcall.co/skype-alternative
+- **2026-2027 Holiday & Q1 Tax-Season Calling Rates (IRS, HMRC, US/UK Banks & 31 Airlines):** https://internationalcall.co/call/christmas-calls-abroad
 
 ## Current directory and embed
 
