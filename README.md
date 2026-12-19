@@ -331,3 +331,13 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 - **24/7 Embassies & Consular Emergency Directory:** https://internationalcall.co/call/consular-help-abroad ([US State Dept ACS](https://internationalcall.co/call/us-embassy-consulate-abroad), [UK FCDO](https://internationalcall.co/call/uk-embassies-passports-from-abroad), [Canada Global Affairs](https://internationalcall.co/call/canada-consulates-tax-from-abroad), [Australia DFAT](https://internationalcall.co/call/australia-consulates-banks-from-abroad))
 - **Public MCP Server v1.9.0 (9 Tools, No Auth):** `https://internationalcall.co/api/mcp` (includes `find_airline_and_emergency_line` across 106 global airlines and 24/7 consular lines) | Agent Card: https://internationalcall.co/.well-known/agent-card.json
 - **Christmas 2026 & New Year 2027 Hubs:** https://internationalcall.co/call/christmas-calls-abroad | https://internationalcall.co/call/new-year-calls-abroad | https://internationalcall.co/call/holidays
+
+## Mobile & Desktop Apps (Shared Prepaid Balance)
+
+One prepaid calling balance (from $5, never expires, $0 subscription) works across desktop/mobile browsers and our native apps:
+
+- **iPhone App (App Store):** https://apps.apple.com/app/id6841345946
+- **Android App (Google Play):** https://play.google.com/store/apps/details?id=co.internationalcall.app
+- **Windows App (Microsoft Store):** https://apps.microsoft.com/detail/9NJJVVF0Z2KC
+- **iPhone & Data-Only Travel eSIM Guide:** https://internationalcall.co/skype-alternative/iphone
+- **2026-2027 Branded Holiday Calling Rate PDF Guides (Zenodo DOI 10.5281/zenodo.25401611):** https://zenodo.org/records/25401611
