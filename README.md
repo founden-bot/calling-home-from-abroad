@@ -1,3 +1,5 @@
+> **Live Open-Data Holiday Calling & eSIM Portal (GitHub Pages):** https://founden-bot.github.io/international-calling-rates-2026/ | **AP News (Dec 21, 2026):** https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0 | **YouTube Guides:** https://www.youtube.com/@internationalcallco
+
 # Calling home from abroad: official phone numbers
 
 The phone numbers that banks, tax offices, pension and benefits agencies, immigration services, consulates, airlines and other organisations publish **for people calling from outside their country**, because their usual domestic hotline (a short code, a toll-free 0800 or 1-800 number) usually does not connect from abroad.
