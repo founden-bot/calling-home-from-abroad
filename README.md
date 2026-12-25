@@ -20,6 +20,8 @@ Query all 2,690 verified overseas numbers and live per-minute calling rates dire
 - **Step-by-step connector setup & shared-balance iPhone/Android apps:** https://internationalcall.co/apps
 - **Public REST API & OpenAPI 3.1:** https://internationalcall.co/docs/api
 - **Skype Credit replacement (post-May 2025) & 1-800 calling from abroad:** https://internationalcall.co/skype-alternative
+- **January 2027 University Admissions, Bursar, Housing & Testing Agencies (US, UK, Canada, EU):** https://internationalcall.co/call/university-admissions-from-abroad ([Markdown guide](guides/university-admissions-visa-calling-2027.md), [JSON](data/university-admissions-visa-2027.json), [CSV](data/university-admissions-visa-2027.csv))
+- **January 2027 Visa, SEVP/SEVIS, UKVI & Embassy Appointment Calling:** https://internationalcall.co/call/visa-embassy-appointment-from-abroad
 - **2026-2027 Holiday & Q1 Tax-Season Calling Rates (IRS, HMRC, US/UK Banks & 31 Airlines):** https://internationalcall.co/call/christmas-calls-abroad
 
 ## Current directory and embed
