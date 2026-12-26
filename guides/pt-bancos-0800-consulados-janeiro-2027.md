@@ -30,9 +30,9 @@ Morar ou viajar fora do Brasil em janeiro de 2027 exige frequentemente ligar par
 
 | Domestic Number | E.164 | Organisation | Test Result (2026-12-26) |
 | --- | --- | --- | --- |
-| `0800 729 0722` | `+558007290722` | Banco do Brasil | **** |
-| `0800 887 1118` | `+558008871118` | Azul | **** |
-| `0800 570 0022` | `+558005700022` | Bradesco | **** |
+| `0800 729 0722` | `+558007290722` | Banco do Brasil | **answered** |
+| `0800 887 1118` | `+558008871118` | Azul | **answered** |
+| `0800 570 0022` | `+558005700022` | Bradesco | **refused** |
 
 ## Direct Links & Open Data
 
