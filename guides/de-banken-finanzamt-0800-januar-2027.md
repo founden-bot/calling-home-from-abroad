@@ -40,7 +40,7 @@ Nach dem Ende von Skype Guthaben suchen viele Auslandsdeutsche, Reisende und Stu
 
 ## Direct Links & Open Data
 
-- Im Browser anrufen (ohne Abo, ab 5 USD Guthaben, Minutentarif vor dem Klingeln sichtbar; Anrufe von ausserhalb der USA): https://internationalcall.co/de/anrufen/aus-dem-ausland?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
+- Im Browser anrufen (ohne Abo, ab 5 USD Guthaben, Minutentarif vor dem Klingeln sichtbar; Anrufe von ausserhalb der USA): https://internationalcall.co/de/aus-dem-ausland-anrufen?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
