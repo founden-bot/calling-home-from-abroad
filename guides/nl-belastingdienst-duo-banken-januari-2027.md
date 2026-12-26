@@ -28,7 +28,7 @@ In januari 2027 bellen Nederlanders in het buitenland massaal naar de BelastingT
 
 ## Direct Links & Open Data
 
-- Direct bellen vanuit de browser (geen abonnement, beltegoed vanaf 5 USD, tarief vooraf zichtbaar; beschikbaar buiten de VS): https://internationalcall.co/nl/bellen/vanuit-buitenland?utm_source=github&utm_medium=guide&utm_campaign=jan2027-nl
+- Direct bellen vanuit de browser (geen abonnement, beltegoed vanaf 5 USD, tarief vooraf zichtbaar; beschikbaar buiten de VS): https://internationalcall.co/nl/bellen-vanuit-buitenland?utm_source=github&utm_medium=guide&utm_campaign=jan2027-nl
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-nl
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-nl
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
