@@ -28,7 +28,7 @@ En janvier 2027, les expatries francais et voyageurs a l'etranger doivent souven
 
 ## Direct Links & Open Data
 
-- Appeler depuis le navigateur (sans abonnement, credit prepaye des 5 USD, tarif affiche avant la sonnerie; appels disponibles hors Etats-Unis): https://internationalcall.co/fr/appeler/depuis-letranger?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
+- Appeler depuis le navigateur (sans abonnement, credit prepaye des 5 USD, tarif affiche avant la sonnerie; appels disponibles hors Etats-Unis): https://internationalcall.co/fr/appeler-depuis-etranger?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
