@@ -30,13 +30,13 @@ Nach dem Ende von Skype Guthaben suchen viele Auslandsdeutsche, Reisende und Stu
 
 | Domestic Number | E.164 | Organisation | Test Result (2026-12-26) |
 | --- | --- | --- | --- |
-| `0800 330 1000` | `+498003301000` | Telekom | **** |
-| `0800 172 1212` | `+498001721212` | Vodafone | **** |
-| `0800 285 85 85` | `+498002858585` | Techniker Krankenkasse (TK) | **** |
-| `0800 4 5555 00` | `+498004555500` | Bundesagentur für Arbeit | **** |
-| `0800 444 1000` | `+498004441000` | ERGO Direkt | **** |
-| `0800 1000 4800` | `+4980010004800` | Deutsche Rentenversicherung | **** |
-| `0800 333 1010` | `+498003331010` | BARMER | **** |
+| `0800 330 1000` | `+498003301000` | Telekom | **answered** |
+| `0800 172 1212` | `+498001721212` | Vodafone | **answered** |
+| `0800 285 85 85` | `+498002858585` | Techniker Krankenkasse (TK) | **answered** |
+| `0800 4 5555 00` | `+498004555500` | Bundesagentur für Arbeit | **answered** |
+| `0800 444 1000` | `+498004441000` | ERGO Direkt | **answered** |
+| `0800 1000 4800` | `+4980010004800` | Deutsche Rentenversicherung | **rang** |
+| `0800 333 1010` | `+498003331010` | BARMER | **rang** |
 
 ## Direct Links & Open Data
 
