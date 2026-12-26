@@ -2,7 +2,7 @@
 
 Updated: 2026-12-26 | Publisher: InternationalCall.co | License: CC BY 4.0
 
-Nei nostri test reali del 26 dicembre 2026 tutti e quattro i numeri verdi italiani provati (INPS 803 164, Intesa Sanpaolo 800 303 303, Agenzia delle Entrate 800 90 96 96 e Nexi 800 15 16 16) non hanno connesso dall'estero. Per chiamare dall'estero a gennaio 2027 e indispensabile usare i numeri geografici +39 dedicati ai residenti all'estero elencati qui sotto, chiamabili dal browser a 0,034 USD/min senza abbonamento.
+Nei nostri test reali del 26 dicembre 2026 tutti e quattro i numeri verdi italiani provati (INPS 803 164, Intesa Sanpaolo 800 303 303, Agenzia delle Entrate 800 90 96 96 e Nexi 800 15 16 16) non hanno connesso dall'estero. Per chiamare dall'estero a gennaio 2027 è indispensabile usare i numeri geografici +39 dedicati ai residenti all'estero elencati qui sotto, chiamabili dal browser a 0,034 USD/min senza abbonamento.
 
 - Live browser calling rate to Italy (+39): landline $0.0341/min, mobile $0.0795/min (45-minute landline hold estimate: $1.53).
 - Mobile apps (shared balance): iOS App Store (https://apps.apple.com/app/id6841345946) | Android Google Play (https://play.google.com/store/apps/details?id=co.internationalcall.app)
@@ -11,8 +11,8 @@ Nei nostri test reali del 26 dicembre 2026 tutti e quattro i numeri verdi italia
 
 | Ente o Banca | Linea | Numero geografico verificato dall'estero | Tariffa/min (USD) | Chiama |
 | --- | --- | --- | --- | --- |
-| Agenzia delle Entrate | Call center with an operator: tax questions, refunds and notices, fr | `0039 06.45470468` | $0.0341 | [Call](https://internationalcall.co/?n=390645470468&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
-| Agenzia delle Entrate | Non-resident taxpayers: checks, refunds and assessments (Centro Oper | `+39 0697619750` | $0.0341 | [Call](https://internationalcall.co/?n=390697619750&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
+| Agenzia delle Entrate | Call center with an operator: tax questions, refunds and notices, from abroad | `0039 06.45470468` | $0.0341 | [Call](https://internationalcall.co/?n=390645470468&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
+| Agenzia delle Entrate | Non-resident taxpayers: checks, refunds and assessments (Centro Operativo di Pescara) | `+39 0697619750` | $0.0341 | [Call](https://internationalcall.co/?n=390697619750&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | Banca Mediolanum | Banking Center, accounts and internet banking, from abroad | `+39 02 9045 1625` | $0.0341 | [Call](https://internationalcall.co/?n=390290451625&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | Banca MPS | General assistance on products and services, from abroad | `+39 0577 382999` | $0.0341 | [Call](https://internationalcall.co/?n=390577382999&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | Banco BPM | Block a Bancomat, PagoBancomat or Maestro debit card, from abroad | `+39 0260843768` | $0.0341 | [Call](https://internationalcall.co/?n=390260843768&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
@@ -22,7 +22,7 @@ Nei nostri test reali del 26 dicembre 2026 tutti e quattro i numeri verdi italia
 | Crédit Agricole Italia | Personal and small-business assistance, from abroad | `+39 0521914555` | $0.0341 | [Call](https://internationalcall.co/?n=390521914555&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | Crédit Agricole Italia | Block a Visa, Mastercard or EasyPlus debit card, from abroad | `+39 02 34980020` | $0.0341 | [Call](https://internationalcall.co/?n=390234980020&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | Crédit Agricole Italia | Block a BANCOMAT or EasyCash debit card, from abroad | `+39 02 60843768` | $0.0341 | [Call](https://internationalcall.co/?n=390260843768&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
-| Fineco | Voice portal, account information and assistance, from mobile and ab | `+39 02 2899 2899` | $0.0341 | [Call](https://internationalcall.co/?n=390228992899&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
+| Fineco | Voice portal, account information and assistance, from mobile and abroad | `+39 02 2899 2899` | $0.0341 | [Call](https://internationalcall.co/?n=390228992899&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | ING Italia | Customer service, from mobile and abroad | `+39 02 99 96 789` | $0.0341 | [Call](https://internationalcall.co/?n=39029996789&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 | INPS | Contact Center (from mobiles, paid) | `+39 06 164164` | $0.0341 | [Call](https://internationalcall.co/?n=3906164164&utm_source=github&utm_medium=guide&utm_campaign=jan2027-it) |
 
@@ -37,7 +37,8 @@ Nei nostri test reali del 26 dicembre 2026 tutti e quattro i numeri verdi italia
 
 ## Direct Links & Open Data
 
-- Chiama dal browser senza abbonamento (credito prepagato da 5 USD, tariffa visibile prima dello squillo; chiamate attive da fuori gli Stati Uniti): https://internationalcall.co/call/from-abroad/italy?utm_source=github&utm_medium=guide&utm_campaign=jan2027-it
+- Chiama dal browser senza abbonamento (credito prepagato da 5 USD, tariffa visibile prima dello squillo; chiamate attive da fuori gli Stati Uniti): https://internationalcall.co/it/chiamare-dall-estero?utm_source=github&utm_medium=guide&utm_campaign=jan2027-it
+- Numeri verdi 800/803 dall'estero (test reali e numeri fissi sostitutivi): https://internationalcall.co/it/numero-verde-dall-estero?utm_source=github&utm_medium=guide&utm_campaign=jan2027-it
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-it
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-it
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds

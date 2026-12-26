@@ -1,15 +1,15 @@
-# Jak zadzwonic do ZUS, KIS, PKO BP, mBanku i na polskie infolinie 800/801 z zagranicy w styczniu 2027
+# Jak zadzwonić do ZUS, KIS, PKO BP, mBanku i na polskie infolinie 800/801 z zagranicy w styczniu 2027
 
 Updated: 2026-12-26 | Publisher: InternationalCall.co | License: CC BY 4.0
 
-W testach na zywo przeprowadzonych 26 grudnia 2026 r. wszystkie piec przetestowanych polskich infolinii 800 i 801 (PKO Bank Polski 800 302 302, Inteligo 800 121 121, Bank Millennium 801 331 331, Krajowa Informacja Skarbowa 801 055 055 oraz mBank 801 300 800) odebralo polaczenie z naszej linii przegladarkowej. Ponizej zestawienie zweryfikowanych numerow bankow i urzedow w Polsce na styczen 2027.
+W testach na żywo przeprowadzonych 26 grudnia 2026 r. wszystkie pięć przetestowanych polskich infolinii 800 i 801 (PKO Bank Polski 800 302 302, Inteligo 800 121 121, Bank Millennium 801 331 331, Krajowa Informacja Skarbowa 801 055 055 oraz mBank 801 300 800) odebrało połączenie z naszej linii przeglądarkowej. Poniżej zestawienie zweryfikowanych numerów banków i urzędów w Polsce na styczeń 2027.
 
 - Live browser calling rate to Poland (+48): landline $0.0582/min, mobile $0.1237/min (45-minute landline hold estimate: $2.62).
 - Mobile apps (shared balance): iOS App Store (https://apps.apple.com/app/id6841345946) | Android Google Play (https://play.google.com/store/apps/details?id=co.internationalcall.app)
 
 ## Verified Overseas Numbers (January 2027)
 
-| Instytucja | Linia | Zweryfikowany numer z zagranicy | Stawka/min (USD) | Zadzwon |
+| Instytucja | Linia | Zweryfikowany numer z zagranicy | Stawka/min (USD) | Zadzwoń |
 | --- | --- | --- | --- | --- |
 | Alior Bank | Information line, from abroad | `+48 (12) 370 7000` | $0.0582 | [Call](https://internationalcall.co/?n=48123707000&utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl) |
 | Bank Millennium | TeleMillennium, from mobiles and from abroad | `+48 22 598 40 40` | $0.0582 | [Call](https://internationalcall.co/?n=48225984040&utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl) |
@@ -26,7 +26,7 @@ W testach na zywo przeprowadzonych 26 grudnia 2026 r. wszystkie piec przetestowa
 | Bank Pekao | Customer line, from abroad | `+48 519 222 222` | $0.0582 | [Call](https://internationalcall.co/?n=48519222222&utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl) |
 | Bank Pekao | Ukrainian-language customer line | `+48 22 591 22 20` | $0.0582 | [Call](https://internationalcall.co/?n=48225912220&utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl) |
 
-### Wyniki testow polskich numerow 800 i 801 z zagranicy (26 grudnia 2026)
+### Wyniki testów polskich numerów 800 i 801 z zagranicy (26 grudnia 2026)
 
 | Domestic Number | E.164 | Organisation | Test Result (2026-12-26) |
 | --- | --- | --- | --- |
@@ -38,7 +38,8 @@ W testach na zywo przeprowadzonych 26 grudnia 2026 r. wszystkie piec przetestowa
 
 ## Direct Links & Open Data
 
-- Zadzwon przez przegladarke bez abonamentu (doladowanie od 5 USD, stawka widoczna przed polaczeniem; dostepne spoza USA): https://internationalcall.co/call/from-abroad/poland?utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl
+- Zadzwoń przez przeglądarkę bez abonamentu (doładowanie od 5 USD, stawka widoczna przed połączeniem; dostępne spoza USA): https://internationalcall.co/pl/dzwonienie-z-zagranicy?utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl
+- Infolinie 800 i 801 z zagranicy (wyniki testów na żywo): https://internationalcall.co/pl/infolinia-800-801-z-zagranicy?utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-pl
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
