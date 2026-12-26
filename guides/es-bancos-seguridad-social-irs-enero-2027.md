@@ -30,11 +30,11 @@ En enero de 2027, miles de hispanohablantes en el extranjero necesitan llamar a 
 
 | Domestic Number | E.164 | Organisation | Test Result (2026-12-26) |
 | --- | --- | --- | --- |
-| `900 40 40 90` | `+34900404090` | CaixaBank | **** |
-| `900 102 801` | `+34900102801` | BBVA | **** |
-| `900 105 115` | `+34900105115` | ING | **** |
-| `900 225 235` | `+34900225235` | Iberdrola | **** |
-| `800 760 909` | `+34800760909` | Endesa | **** |
+| `900 40 40 90` | `+34900404090` | CaixaBank | **answered** |
+| `900 102 801` | `+34900102801` | BBVA | **answered** |
+| `900 105 115` | `+34900105115` | ING | **answered** |
+| `900 225 235` | `+34900225235` | Iberdrola | **answered** |
+| `800 760 909` | `+34800760909` | Endesa | **failed** |
 
 ## Direct Links & Open Data
 
