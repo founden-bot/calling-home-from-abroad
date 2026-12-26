@@ -356,3 +356,17 @@ One prepaid calling balance (from $5, never expires, $0 subscription) works acro
 - **Windows App (Microsoft Store):** https://apps.microsoft.com/detail/9NJJVVF0Z2KC
 - **iPhone & Data-Only Travel eSIM Guide:** https://internationalcall.co/skype-alternative/iphone
 - **2026-2027 Branded Holiday Calling Rate PDF Guides (Zenodo DOI 10.5281/zenodo.25401611):** https://zenodo.org/records/25401611
+
+## January 2027 Native-Language Calling Guides (9 Languages)
+
+Verified overseas bank, tax office, pension, embassy, and domestic toll-free calling guides updated 26 December 2026:
+
+- **Deutsch (DE)**: [Deutsche Banken, Finanzamt, Rentenversicherung und 0800-Nummern im Januar 2027 aus dem Ausland anrufen](guides/de-banken-finanzamt-0800-januar-2027.md)
+- **Francais (FR)**: [Appeler sa banque francaise, les impots, la CAF ou Ameli depuis l'etranger en janvier 2027 (apres Skype)](guides/fr-banques-impots-caf-janvier-2027.md)
+- **Espanol (ES)**: [Como llamar a bancos de Espana, numeros 900, Seguridad Social o el IRS desde el extranjero en enero 2027](guides/es-bancos-seguridad-social-irs-enero-2027.md)
+- **Portugues (BR/PT)**: [Como ligar para Banco do Brasil, Caixa, Itau, Bradesco e numeros 0800 do exterior em janeiro de 2027](guides/pt-bancos-0800-consulados-janeiro-2027.md)
+- **Nederlands (NL)**: [Belastingdienst, DUO, SVB en Nederlandse banken bellen vanuit het buitenland in januari 2027 (zonder Skype)](guides/nl-belastingdienst-duo-banken-januari-2027.md)
+- **Italiano (IT)**: [Come chiamare INPS, Agenzia delle Entrate e banche italiane dall'estero a gennaio 2027 (numeri 800 vs fissi +39)](guides/it-inps-agenzia-entrate-banche-gennaio-2027.md)
+- **Polski (PL)**: [Jak zadzwonic do ZUS, KIS, PKO BP, mBanku i na polskie infolinie 800/801 z zagranicy w styczniu 2027](guides/pl-zus-kis-banki-styczen-2027.md)
+- **日本語 (JA)**: [【2027年1月版】海外から日本の銀行・カード会社・年金ダイヤルに電話する方法（0120検証結果とSkype終了後の代替手段）](guides/ja-japan-banks-pension-0120-january-2027.md)
+- **한국어 (KO)**: [2027년 1월 해외에서 한국 은행·카드사·1588/1599·국민건강보험공단 전화하는 방법 (실측 11/11 연결 결과)](guides/ko-korea-banks-1588-pension-january-2027.md)
