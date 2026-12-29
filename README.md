@@ -2,6 +2,10 @@
 
 # Calling home from abroad: official phone numbers
 
+**Office hours in your time zone** · [Deutsch](https://founden-bot.github.io/calling-home-from-abroad/hours/de/) · [Français](https://founden-bot.github.io/calling-home-from-abroad/hours/fr/) · [Nederlands](https://founden-bot.github.io/calling-home-from-abroad/hours/nl/) · [Português](https://founden-bot.github.io/calling-home-from-abroad/hours/pt/) · [日本語](https://founden-bot.github.io/calling-home-from-abroad/hours/ja/) · [한국어](https://founden-bot.github.io/calling-home-from-abroad/hours/ko/)
+
+Save the next opening to your calendar or check the price of a browser call to that line. The time is converted on your device.
+
 The phone numbers that banks, tax offices, pension and benefits agencies, immigration services, consulates, airlines and other organisations publish **for people calling from outside their country**, because their usual domestic hotline (a short code, a toll-free 0800 or 1-800 number) usually does not connect from abroad.
 
 **2,690 lines across 2,233 organisations in 170 countries.** Every line was read on the organisation's own website, and each record keeps that source and the date it was read.
