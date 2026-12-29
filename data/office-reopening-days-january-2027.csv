@@ -1,0 +1,83 @@
+country,iso2,offices_open_again,closed_again,numbers_page
+US,US,2027-01-04,,https://internationalcall.co/call/from-abroad/united-states
+UK,GB,2027-01-04,,https://internationalcall.co/call/from-abroad/united-kingdom
+Canada,CA,2027-01-04,,https://internationalcall.co/call/from-abroad/canada
+Australia,AU,2027-01-04,,https://internationalcall.co/call/from-abroad/australia
+New Zealand,NZ,2027-01-05,,https://internationalcall.co/call/from-abroad/new-zealand
+Ireland,IE,2027-01-04,,https://internationalcall.co/call/from-abroad/ireland
+Germany,DE,2027-01-04,,https://internationalcall.co/call/from-abroad/germany
+France,FR,2027-01-04,,https://internationalcall.co/call/from-abroad/france
+Belgium,BE,2027-01-04,,https://internationalcall.co/call/from-abroad/belgium
+Italy,IT,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/italy
+Spain,ES,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/spain
+Portugal,PT,2027-01-04,,https://internationalcall.co/call/from-abroad/portugal
+Netherlands,NL,2027-01-04,,https://internationalcall.co/call/from-abroad/netherlands
+Switzerland,CH,2027-01-04,,https://internationalcall.co/call/from-abroad/switzerland
+Austria,AT,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/austria
+Poland,PL,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/poland
+Czechia,CZ,2027-01-04,,https://internationalcall.co/call/from-abroad/czechia
+Slovakia,SK,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/slovakia
+Hungary,HU,2027-01-04,,https://internationalcall.co/call/from-abroad/hungary
+Croatia,HR,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/croatia
+Bosnia,BA,2027-01-04,,https://internationalcall.co/call/from-abroad/bosnia-and-herzegovina
+North Macedonia,MK,2027-01-04,2027-01-07,https://internationalcall.co/call/from-abroad/north-macedonia
+Albania,AL,2027-01-05,,https://internationalcall.co/call/from-abroad/albania
+Bulgaria,BG,2027-01-04,,https://internationalcall.co/call/from-abroad/bulgaria
+Romania,RO,2027-01-04,2027-01-06 2027-01-07,https://internationalcall.co/call/from-abroad/romania
+Moldova,MD,2027-01-04,2027-01-07 2027-01-08,https://internationalcall.co/call/from-abroad/moldova
+Ukraine,UA,2027-01-04,,https://internationalcall.co/call/from-abroad/ukraine
+Sweden,SE,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/sweden
+Norway,NO,2027-01-04,,https://internationalcall.co/call/from-abroad/norway
+Denmark,DK,2027-01-04,,https://internationalcall.co/call/from-abroad/denmark
+Finland,FI,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/finland
+Turkey,TR,2027-01-04,,https://internationalcall.co/call/from-abroad/turkey
+Cyprus,CY,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/cyprus
+Israel,IL,2027-01-03,,https://internationalcall.co/call/from-abroad/israel
+Lebanon,LB,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/lebanon
+Jordan,JO,2027-01-03,,https://internationalcall.co/call/from-abroad/jordan
+UAE,AE,2027-01-04,,https://internationalcall.co/call/from-abroad/united-arab-emirates
+Saudi Arabia,SA,2027-01-03,,https://internationalcall.co/call/from-abroad/saudi-arabia
+Qatar,QA,2027-01-03,,https://internationalcall.co/call/from-abroad/qatar
+Kuwait,KW,2027-01-03,,https://internationalcall.co/call/from-abroad/kuwait
+Egypt,EG,2027-01-03,2027-01-07,https://internationalcall.co/call/from-abroad/egypt
+Armenia,AM,2027-01-04,2027-01-06,https://internationalcall.co/call/from-abroad/armenia
+Georgia,GE,2027-01-04,2027-01-07,https://internationalcall.co/call/from-abroad/georgia
+Senegal,SN,2027-01-04,,https://internationalcall.co/call/from-abroad/senegal
+Côte d'Ivoire,CI,2027-01-04,,https://internationalcall.co/call/from-abroad/cote-d-ivoire
+Nigeria,NG,2027-01-04,,https://internationalcall.co/call/from-abroad/nigeria
+Ghana,GH,2027-01-04,2027-01-07,https://internationalcall.co/call/from-abroad/ghana
+Kenya,KE,2027-01-04,,https://internationalcall.co/call/from-abroad/kenya
+South Africa,ZA,2027-01-04,,https://internationalcall.co/call/from-abroad/south-africa
+India,IN,2027-01-04,,https://internationalcall.co/call/from-abroad/india
+Pakistan,PK,2027-01-04,,https://internationalcall.co/call/from-abroad/pakistan
+Uzbekistan,UZ,2027-01-04,,https://internationalcall.co/call/from-abroad/uzbekistan
+Kazakhstan,KZ,2027-01-05,2027-01-07,https://internationalcall.co/call/from-abroad/kazakhstan
+Bangladesh,BD,2027-01-03,,https://internationalcall.co/call/from-abroad/bangladesh
+Sri Lanka,LK,2027-01-04,,https://internationalcall.co/call/from-abroad/sri-lanka
+Nepal,NP,2027-01-03,2027-01-11,https://internationalcall.co/call/from-abroad/nepal
+Korea,KR,2027-01-04,,https://internationalcall.co/call/from-abroad/south-korea
+Japan,JP,2027-01-04,2027-01-11,https://internationalcall.co/call/from-abroad/japan
+Hong Kong,HK,2027-01-04,,https://internationalcall.co/call/from-abroad/hong-kong
+Taiwan,TW,2027-01-04,,https://internationalcall.co/call/from-abroad/taiwan
+Singapore,SG,2027-01-04,,https://internationalcall.co/call/from-abroad/singapore
+Malaysia,MY,2027-01-04,,https://internationalcall.co/call/from-abroad/malaysia
+Philippines,PH,2027-01-04,,https://internationalcall.co/call/from-abroad/philippines
+Thailand,TH,2027-01-04,,https://internationalcall.co/call/from-abroad/thailand
+Vietnam,VN,2027-01-04,,https://internationalcall.co/call/from-abroad/vietnam
+Indonesia,ID,2027-01-04,2027-01-05,https://internationalcall.co/call/from-abroad/indonesia
+Mexico,MX,2027-01-04,,https://internationalcall.co/call/from-abroad/mexico
+Brazil,BR,2027-01-04,,https://internationalcall.co/call/from-abroad/brazil
+Colombia,CO,2027-01-04,2027-01-11,https://internationalcall.co/call/from-abroad/colombia
+Argentina,AR,2027-01-04,,https://internationalcall.co/call/from-abroad/argentina
+Chile,CL,2027-01-04,,https://internationalcall.co/call/from-abroad/chile
+Peru,PE,2027-01-04,,https://internationalcall.co/call/from-abroad/peru
+Uruguay,UY,2027-01-04,,https://internationalcall.co/call/from-abroad/uruguay
+Ecuador,EC,2027-01-04,,https://internationalcall.co/call/from-abroad/ecuador
+Venezuela,VE,2027-01-04,,https://internationalcall.co/call/from-abroad/venezuela
+Dominican Republic,DO,2027-01-05,,https://internationalcall.co/call/from-abroad/dominican-republic
+Guatemala,GT,2027-01-04,,https://internationalcall.co/call/from-abroad/guatemala
+El Salvador,SV,2027-01-04,,https://internationalcall.co/call/from-abroad/el-salvador
+Honduras,HN,2027-01-04,,https://internationalcall.co/call/from-abroad/honduras
+Jamaica,JM,2027-01-04,,https://internationalcall.co/call/from-abroad/jamaica
+Trinidad and Tobago,TT,2027-01-04,,https://internationalcall.co/call/from-abroad/trinidad-and-tobago
+Guyana,GY,2027-01-04,,https://internationalcall.co/call/from-abroad/guyana
