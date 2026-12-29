@@ -1,6 +1,6 @@
 # New Year & January 2027 Multilingual Guide: Calling Foreign Banks, Tax Offices, Embassies, Airlines & Toll-Free Numbers Abroad
 
-Live December 26, 2026 reference published by [InternationalCall.co](https://internationalcall.co) (CC BY 4.0). Works in Chrome, Safari, [iPhone App Store](https://apps.apple.com/us/app/internationalcall-call-abroad/id6841345946), and [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app) over Wi-Fi or any data-only travel eSIM. Prepaid credit starts at $5, never expires, no subscription, and works from any country outside the United States.
+Live December 26, 2026 reference published by [InternationalCall.co](https://internationalcall.co) (CC BY 4.0). Works in Chrome, Safari, [iPhone App Store](https://apps.apple.com/us/app/internationalcall-call-abroad/id6841345946), and [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app) over Wi-Fi or any data-only travel eSIM. Prepaid credit starts at $5, is valid for 12 months, no subscription, and works from any country outside the United States.
 
 ## Core Tools & Reopening Hubs (English)
 

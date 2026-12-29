@@ -4,7 +4,7 @@ Between December 26 and January 15, millions of expats, students, and winter tra
 
 Because WhatsApp, FaceTime, and data-only travel eSIMs cannot dial regular public telephone numbers (and Skype Credit closed in May 2025), calling these offices from a mobile phone abroad often triggers **$12/day carrier roaming passes** or **$2.00 to $3.00/min** voice fees while you wait on hold.
 
-**[InternationalCall.co](https://internationalcall.co/call/january-bank-embassy-tax-calls)** lets you call any verified overseas bank, tax office, embassy, airline, or US/Canadian 1-800 line directly from Chrome, Safari, iPhone, or Android over Wi-Fi or a travel eSIM. Prepaid credit starts at $5, never expires, requires no subscription, and works from any country outside the United States.
+**[InternationalCall.co](https://internationalcall.co/call/january-bank-embassy-tax-calls)** lets you call any verified overseas bank, tax office, embassy, airline, or US/Canadian 1-800 line directly from Chrome, Safari, iPhone, or Android over Wi-Fi or a travel eSIM. Prepaid credit starts at $5, is valid for 12 months, requires no subscription, and works from any country outside the United States.
 
 ## Verified Overseas Tax Office Numbers (December 26 to January 15, 2027)
 
@@ -65,7 +65,7 @@ Holiday weather delays often put travelers on hold for 45 to 90 minutes. Dial ai
 
 Billing starts when the remote line answers, including automated IVR menus and hold music. Because **Auto-Reload runs before dialing and cannot extend an active call**, make sure your balance covers both hold time and the conversation before pressing Call:
 
-1. **Single bank or airline call**: $5 or $10 prepaid credit covers over 150 to 300 minutes to US, UK, or Canadian landlines (unused credit never expires).
+1. **Single bank or airline call**: $5 or $10 prepaid credit covers over 150 to 300 minutes to US, UK, or Canadian landlines (credit is valid for 12 months).
 2. **Tax season, visa & multi-office calls**: pick a [$25, $50, or $100 Traveler & Expat Bundle](https://internationalcall.co/bundles) or turn on optional **Auto-Reload ($0 charged today for returning callers)** so your balance stays ready above $3 before future calls.
 3. **Advisors, expat CPAs & frequent callers**: [Monthly Calling Plans ($25, $50, or $100/month)](https://internationalcall.co/plans) add rollover credit every month with automatic Stripe PDF VAT/EIN invoices, and [Shared Team Balances](https://internationalcall.co/teams) let a whole office draw from one prepaid pool.
 

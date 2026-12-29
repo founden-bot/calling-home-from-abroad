@@ -2,7 +2,7 @@
 
 Live per-minute international calling reference for expats, overseas families, and holiday travelers calling ordinary landlines, mobiles, banks, and airline desks between December 20, 2026 and January 2, 2027 (after Skype Credit retired in May 2025).
 
-All per-minute rates below were read live from [InternationalCall.co](https://internationalcall.co/pricing) (`/api/v1/rates`) on December 19, 2026. Prepaid credit never expires, carries no monthly subscription or connection fee, and shares one balance across any web browser, [iPhone App Store](https://apps.apple.com/app/id6841345946), and [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app).
+All per-minute rates below were read live from [InternationalCall.co](https://internationalcall.co/pricing) (`/api/v1/rates`) on December 19, 2026. Prepaid credit is valid for 12 months, carries no monthly subscription or connection fee, and shares one balance across any web browser, [iPhone App Store](https://apps.apple.com/app/id6841345946), and [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app).
 
 ## Quick Holiday Links
 
@@ -45,7 +45,7 @@ All per-minute rates below were read live from [InternationalCall.co](https://in
 
 1. Choose $10, $20, $30, or $50 at https://internationalcall.co/gift (no account required to purchase; card, Apple Pay, or Google Pay via Stripe).
 2. Copy the shareable claim link shown immediately on screen and emailed to you.
-3. Send the link by WhatsApp, SMS, email, or a holiday card. Your recipient signs in, adds the credit once, and dials any ordinary landline or mobile from their web browser or mobile app. Unused credit never expires.
+3. Send the link by WhatsApp, SMS, email, or a holiday card. Your recipient signs in, adds the credit once, and dials any ordinary landline or mobile from their web browser or mobile app. Credit is valid for 12 months.
 
 ## Why Browser Calling Matters After Skype Shut Down
 

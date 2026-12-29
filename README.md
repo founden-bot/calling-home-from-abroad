@@ -353,7 +353,7 @@ To put a live lookup into a study-abroad, relocation or travel guide, open the [
 
 ## Mobile & Desktop Apps (Shared Prepaid Balance)
 
-One prepaid calling balance (from $5, never expires, $0 subscription) works across desktop/mobile browsers and our native apps:
+One prepaid calling balance (from $5, valid for 12 months, $0 subscription) works across desktop/mobile browsers and our native apps:
 
 - **iPhone App (App Store):** https://apps.apple.com/app/id6841345946
 - **Android App (Google Play):** https://play.google.com/store/apps/details?id=co.internationalcall.app

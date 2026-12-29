@@ -6,7 +6,7 @@ In January, expats, international students and snowbirds outside the US face a s
 
 ## Key Facts (Verified 2026-12-25)
 
-- **Transparent per-minute cost and immediate top-up:** Dial straight from Chrome or Safari at [internationalcall.co/call/january-bank-embassy-tax-calls](https://internationalcall.co/call/january-bank-embassy-tax-calls), or from the iPhone and Android apps using one shared prepaid balance (starts at $5, never expires, no subscription).
+- **Transparent per-minute cost and immediate top-up:** Dial straight from Chrome or Safari at [internationalcall.co/call/january-bank-embassy-tax-calls](https://internationalcall.co/call/january-bank-embassy-tax-calls), or from the iPhone and Android apps using one shared prepaid balance (starts at $5, is valid for 12 months, no subscription).
 - **45-minute hold vs mobile roaming ($50 to $100):**
   - US & Canada (including 1-800/888/855 lines): **$0.0295/min** ($1.33 for 45 min)
   - UK geographic landlines (HMRC, DWP, UK banks): **$0.0324/min** ($1.46 for 45 min)
