@@ -23,6 +23,7 @@ Query all 2,690 verified overseas numbers and live per-minute calling rates dire
 - **Streamable HTTP MCP Endpoint:** `https://internationalcall.co/api/mcp`
 - **Step-by-step connector setup & shared-balance iPhone/Android apps:** https://internationalcall.co/apps
 - **Public REST API & OpenAPI 3.1:** https://internationalcall.co/docs/api
+- [Call the IRS, HMRC, HSBC UK or Iberia from a Windows PC after Skype](https://founden-bot.github.io/calling-home-from-abroad/#windows). Pick an overseas line to see the rate in your browser.
 - **Skype Credit replacement (post-May 2025) & 1-800 calling from abroad:** https://internationalcall.co/skype-alternative
 - **Which day offices open again after New Year 2027, in 82 countries (Monday, January 4 in 70 of them):** https://internationalcall.co/call/january-bank-embassy-tax-calls ([table](january-2027-banks-tax-embassies-airlines.md), [CSV](data/office-reopening-days-january-2027.csv))
 - **January 2027 University Admissions, Bursar, Housing & Testing Agencies (US, UK, Canada, EU):** https://internationalcall.co/call/university-admissions-from-abroad ([Markdown guide](guides/university-admissions-visa-calling-2027.md), [JSON](data/university-admissions-visa-2027.json), [CSV](data/university-admissions-visa-2027.csv))
