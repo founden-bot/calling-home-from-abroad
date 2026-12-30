@@ -1,0 +1,40 @@
+name: Check the calling app for Windows
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the Store product and Microsoft's signature without running the installer
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $id = '9NJJVVF0Z2KC'
+          $product = (Invoke-RestMethod "https://displaycatalog.mp.microsoft.com/v7.0/products/${id}?market=GB&languages=en-gb").Product
+          $name = $product.LocalizedProperties[0].ProductTitle
+          $package = $product.DisplaySkuAvailabilities[0].Sku.Properties.Packages[0].PackageFullName
+          if ($product.ProductId -ne $id -or $package -notlike 'O-megaEnterprise.InternationalCall.co_*_5wz2k94c31942') { throw 'Unexpected Store product' }
+          Write-Output "$name $id $package"
+          foreach ($cid in 'ic-softonic-win','ic-uptodown-win') {
+            $file = "$cid.exe"
+            $download = Invoke-WebRequest "https://get.microsoft.com/installer/download/${id}?cid=$cid" -OutFile $file -PassThru
+            if ($download.Headers.'Content-Disposition' -notlike '*International Call Installer.exe*') { throw 'Unexpected installer name' }
+            $sig = Get-AuthenticodeSignature -FilePath $file
+            $sig | Format-List Status,StatusMessage,SignatureType
+            $sig.SignerCertificate | Format-List Subject,Issuer
+            if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notlike 'CN=Microsoft Corporation,*' -or !$sig.TimeStamperCertificate) { throw 'Signature check failed' }
+            $hash = (Get-FileHash $file -Algorithm SHA256).Hash
+            Write-Output "$hash  $file"
+            "$hash  $file" | Add-Content SHA256SUMS.txt
+          }
+      - name: Preserve the checked downloads for one day
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: checked-windows-downloads
+          path: |
+            ic-*.exe
+            SHA256SUMS.txt
+          retention-days: 1
+          if-no-files-found: error
