@@ -44,3 +44,7 @@ En enero de 2027, miles de hispanohablantes en el extranjero necesitan llamar a 
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-es
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-es
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## Guia completa de enero 2027 y PDF descargable (Actualizado 30 dic 2026)
+- [Guia Enero 2027: Bancos, Hacienda, IRS, HMRC, Embajadas y Aerolineas](https://internationalcall.co/es/llamar/bancos-impuestos-aerolineas-enero?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-es)
+- [PDF imprimible en espanol (CC BY 4.0, Zenodo DOI 10.5281/zenodo.25795231)](https://zenodo.org/records/25795231)
