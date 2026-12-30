@@ -45,3 +45,7 @@ Nach dem Ende von Skype Guthaben suchen viele Auslandsdeutsche, Reisende und Stu
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-de
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## Januar-2027-Leitfaden und druckbares PDF (Aktualisiert 30. Dez. 2026)
+- [Januar 2027: Banken, Sperr-Notruf 116 116, Finanzamt, IRS, HMRC & Airlines](https://internationalcall.co/de/banken-finanzamt-fluggesellschaften-januar?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-de)
+- [Klickbares PDF auf Deutsch (CC BY 4.0, Zenodo DOI 10.5281/zenodo.25795231)](https://zenodo.org/records/25795231)
