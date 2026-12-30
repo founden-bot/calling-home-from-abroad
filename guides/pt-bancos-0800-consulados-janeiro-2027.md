@@ -42,3 +42,7 @@ Morar ou viajar fora do Brasil em janeiro de 2027 exige frequentemente ligar par
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-br
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-br
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## Guia completo de janeiro 2027 e PDF clicavel (Atualizado 30 dez 2026)
+- [Guia Janeiro 2027: Bancos, Financas, IRS, HMRC, Embaixadas e Companhias Aereas](https://internationalcall.co/pt/ligar/bancos-impostos-companhias-aereas-janeiro?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-pt)
+- [PDF clicavel em portugues (CC BY 4.0, Zenodo DOI 10.5281/zenodo.25795231)](https://zenodo.org/records/25795231)
