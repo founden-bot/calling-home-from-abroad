@@ -43,3 +43,8 @@ Updated: 2026-12-26 | Publisher: InternationalCall.co | License: CC BY 4.0
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-jp
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-jp
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## 2027年1月 追加ガイド (Updated 30 Dec 2026)
+- [2027年1月 海外銀行・IRS・HMRC・大使館・航空会社まとめ](https://internationalcall.co/ja/kaigai-ginko-zeimu-koku-january?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-ja)
+- [データ専用eSIMで海外の銀行・航空会社へかけるガイド](https://internationalcall.co/ja/esim?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-ja-esim)
+- [note.com 解説記事 (日本語)](https://note.com/internationalco/n/n7fb6d036dafb)
