@@ -33,3 +33,7 @@ En janvier 2027, les expatriés français et voyageurs à l'étranger doivent so
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-fr
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## Guide complet de janvier 2027 et PDF imprimable (Mis a jour 30 dec 2026)
+- [Guide Janvier 2027 : Banques, impots.gouv.fr, Ameli, IRS, HMRC et Compagnies aeriennes](https://internationalcall.co/fr/appeler-banques-impots-aeriennes-janvier?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-fr)
+- [PDF cliquable en francais (CC BY 4.0, Archive.org)](https://archive.org/details/guide-janvier-2027-appeler-banques-impots-aeriennes-etranger)
