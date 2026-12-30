@@ -48,3 +48,7 @@ Updated: 2026-12-26 | Publisher: InternationalCall.co | License: CC BY 4.0
 - Full 24-country toll-free reachability study (86 live calls): https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github&utm_medium=guide&utm_campaign=jan2027-kr
 - Interactive 3,089-line hotline finder: https://internationalcall.co/call/hotline-finder?utm_source=github&utm_medium=guide&utm_campaign=jan2027-kr
 - Open CC BY 4.0 feeds (JSON/CSV): https://internationalcall.co/feeds
+
+## 2027년 1월 추가 가이드 (Updated 30 Dec 2026)
+- [2027년 1월 해외 은행·세무서(IRS/HMRC)·대사관·항공사 전화 가이드](https://internationalcall.co/ko/haeoe-eunhaeng-segeum-hanggong-january?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-ko)
+- [데이터 전용 eSIM으로 해외 은행·항공사 전화 거는 법](https://internationalcall.co/ko/esim?utm_source=github-dataset&utm_medium=referral&utm_campaign=jan2027-ko-esim)
