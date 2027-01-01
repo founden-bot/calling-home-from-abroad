@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Ask for a collect call to a US or Canadian bank | InternationalCall.co</title>
+<meta name="description" content="Print a bank number and a request for a collect call in 11 languages. Show the card to an operator when you cannot call your bank from overseas.">
+<style>
+:root{--accent:#2563EB;--line:#dedede;--ink:#191919;--muted:#494949;font:100%/1.5 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:white}
+*{box-sizing:border-box}main{max-width:42rem;margin:auto;padding:1rem clamp(.25rem,3vw,2rem) 4rem}h1,h2{font-family:"Fraunces",Georgia,serif;line-height:1.15;text-wrap:balance;margin:.6rem 0}h1{font-size:clamp(2rem,6vw,2.9rem)}h2{font-size:1.55rem}h3{margin:1rem 0 .4rem}p{margin:.5rem 0 1rem}
+header{display:flex;align-items:center;gap:.45rem;font-weight:650;font-size:.95rem;margin-bottom:1.1rem}svg{width:2.2rem;height:2.2rem}
+button,a{color:inherit;font:inherit;cursor:pointer}button{border:1px solid var(--line);border-radius:1rem;background:white;padding:.55rem .85rem;min-height:44px}
+button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:#f4f4f4}button:hover{background:#f4f4f4}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.languages,.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}.desk{width:100%;margin-bottom:.4rem;text-align:left;border-radius:.9rem}
+section{padding:1rem 0;border-top:1px solid var(--line)}article{border:1px solid var(--line);border-radius:1.4rem;padding:clamp(.85rem,4vw,1.5rem);margin:.7rem 0;break-inside:avoid}
+.number{font-size:clamp(1.38rem,5.6vw,2.25rem);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.request{font-size:1.35rem;overflow-wrap:anywhere;line-height:1.45}.source{font-size:.87rem;color:var(--muted);overflow-wrap:anywhere}#save{background:var(--accent);color:white;border-color:transparent}
+[hidden]{display:none!important}#result{scroll-margin:1rem}a{text-underline-offset:3px}
+@media print{main{padding:0}main>header,.intro,.actions,#choices,article a,.instructions{display:none}article{margin:0 auto 1rem}#result{border:0;outline:0}}
+</style></head>
+<body><main>
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<div class="intro"><h1>Ask for a collect call to your bank</h1>
+<p>If your mobile has no operator service, show this request to a hotel front desk or a local phone operator. Ask about fees first. The operator must offer the service and your bank must accept the charges.</p></div>
+<div id="choices">
+<section aria-labelledby="languages"><h2 id="languages">Which language should they read?</h2>
+<div class="languages"><button type="button" lang="en" data-language="en" aria-pressed="true">English</button>
+<button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+<button type="button" lang="fr" data-language="fr" aria-pressed="false">Français</button>
+<button type="button" lang="de" data-language="de" aria-pressed="false">Deutsch</button>
+<button type="button" lang="it" data-language="it" aria-pressed="false">Italiano</button>
+<button type="button" lang="pt" data-language="pt" aria-pressed="false">Português</button>
+<button type="button" lang="nl" data-language="nl" aria-pressed="false">Nederlands</button>
+<button type="button" lang="ja" data-language="ja" aria-pressed="false">日本語</button>
+<button type="button" lang="ko" data-language="ko" aria-pressed="false">한국어</button>
+<button type="button" lang="zh" data-language="zh" aria-pressed="false">简体中文</button>
+<button type="button" lang="th" data-language="th" aria-pressed="false">ไทย</button></div></section>
+<section aria-labelledby="banks"><h2 id="banks">Which number do you need?</h2>
+<h3>United States</h3>
+  <button type="button" class="desk" data-desk="american-express" aria-pressed="false"><strong>American Express</strong> · US card members</button>
+<button type="button" class="desk" data-desk="bank-of-america-collect" aria-pressed="false"><strong>Bank of America</strong> · Banking and debit cards</button>
+<button type="button" class="desk" data-desk="capital-one-collect" aria-pressed="false"><strong>Capital One</strong> · US credit cards</button>
+<button type="button" class="desk" data-desk="regions-debit-collect" aria-pressed="false"><strong>Regions Bank</strong> · Debit cards</button>
+<button type="button" class="desk" data-desk="wells-fargo-credit-collect" aria-pressed="false"><strong>Wells Fargo</strong> · Credit cards</button>
+<h3>Canada</h3>
+  <button type="button" class="desk" data-desk="amex-canada-outside" aria-pressed="false"><strong>American Express Canada</strong> · Canadian card members</button>
+<button type="button" class="desk" data-desk="mbna-canada-outside" aria-pressed="false"><strong>MBNA Canada</strong> · Accounts and lost cards</button>
+<button type="button" class="desk" data-desk="rbc-credit-collect" aria-pressed="false"><strong>RBC Royal Bank</strong> · Credit cards</button>
+<button type="button" class="desk" data-desk="rbc-online-collect" aria-pressed="false"><strong>RBC Royal Bank</strong> · Online and mobile banking</button>
+<button type="button" class="desk" data-desk="rbc" aria-pressed="false"><strong>RBC Royal Bank</strong> · Telephone banking</button>
+<button type="button" class="desk" data-desk="scotiabank-credit-collect" aria-pressed="false"><strong>Scotiabank</strong> · Credit Card Centre</button>
+<button type="button" class="desk" data-desk="td-credit-cards-collect" aria-pressed="false"><strong>TD Canada Trust</strong> · Credit cards</button>
+<button type="button" class="desk" data-desk="td-easyline-collect" aria-pressed="false"><strong>TD Canada Trust</strong> · Telephone banking</button></section></div>
+<section id="result" tabindex="-1" aria-label="Request card">
+<div id="cards"><article id="desk-american-express">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>American Express · United States</h2>
+<p>US card members</p>
+<p class="number">+1 336 393 1111</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by americanexpress.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/united-states/american-express?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/US/13363931111">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-bank-of-america-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>Bank of America · United States</h2>
+<p>Banking and debit cards</p>
+<p class="number">+1 315 724 4022</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by bankofamerica.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/united-states/bank-of-america?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/US/13157244022">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-capital-one-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>Capital One · United States</h2>
+<p>US credit cards</p>
+<p class="number">+1 804 934 2001</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by capitalone.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/united-states/capital-one?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/US/18049342001">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-regions-debit-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>Regions Bank · United States</h2>
+<p>Debit cards</p>
+<p class="number">+1 205 940 4151</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by regions.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/united-states/regions-bank?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/US/12059404151">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-wells-fargo-credit-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>Wells Fargo · United States</h2>
+<p>Credit cards</p>
+<p class="number">+1 925 825 7600</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by wellsfargo.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/united-states/wells-fargo?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/US/19258257600">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-amex-canada-outside">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>American Express Canada · Canada</h2>
+<p>Canadian card members</p>
+<p class="number">+1 905 474 0870</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by americanexpress.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/american-express-canada?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/19054740870">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-mbna-canada-outside">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>MBNA Canada · Canada</h2>
+<p>Accounts and lost cards</p>
+<p class="number">+1 613 907 3505</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by mbna.ca. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/mbna-canada?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/16139073505">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-rbc-credit-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>RBC Royal Bank · Canada</h2>
+<p>Credit cards</p>
+<p class="number">+1 416 974 7780</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by rbcroyalbank.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/rbc-royal-bank?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/14169747780">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-rbc-online-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>RBC Royal Bank · Canada</h2>
+<p>Online and mobile banking</p>
+<p class="number">+1 506 864 1555</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by rbcroyalbank.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/rbc-royal-bank?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/15068641555">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-rbc">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>RBC Royal Bank · Canada</h2>
+<p>Telephone banking</p>
+<p class="number">+1 506 864 2275</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by rbcroyalbank.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/rbc-royal-bank?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/15068642275">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-scotiabank-credit-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>Scotiabank · Canada</h2>
+<p>Credit Card Centre</p>
+<p class="number">+1 416 288 1440</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by scotiabank.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/scotiabank?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/14162881440">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-td-credit-cards-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>TD Canada Trust · Canada</h2>
+<p>Credit cards</p>
+<p class="number">+1 416 307 7722</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by td.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/td-canada-trust?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/14163077722">See the price to call this number directly over Wi-Fi</a>
+</article>
+<article id="desk-td-easyline-collect">
+<header><svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64" fill="none" role="img" aria-label="InternationalCall.co">
+  
+  
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#E7EEFD"/>
+  <g transform="rotate(90 32 32)">
+    <path d="M15 31 A23 23 0 0 1 49 31" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none" transform="rotate(90 32 32)"/>
+    <circle cx="20" cy="32" r="6" fill="#2563EB"/>
+  </g>
+</svg>
+ InternationalCall.co</header>
+<h2>TD Canada Trust · Canada</h2>
+<p>Telephone banking</p>
+<p class="number">+1 416 983 5393</p>
+<p class="request" lang="en">Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.</p>
+<p class="source">Listed by td.com. Checked January 1, 2027. Confirm this number with your bank before calling.</p>
+<p>Only an operator can request reverse charges. Your hotel may charge a fee. Keep card numbers and PINs private.</p>
+<a href="https://internationalcall.co/call/from-abroad/canada/td-canada-trust?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=collect-abroad#call/CA/14169835393">See the price to call this number directly over Wi-Fi</a>
+</article></div>
+<div class="actions" hidden><button type="button" id="save">Save offline</button><button type="button" id="print">Print</button><button type="button" id="change">Change details</button></div>
+<p class="instructions">Save the card while online, then open the downloaded file without a connection. A direct call over Wi-Fi is a paid call, even if the bank lists the number for collect calls.</p>
+</section></main>
+<script>
+const requests={"en":"Can you help me make an international collect call to this number? Please tell me about any fees before connecting me.","es":"¿Me puede ayudar a hacer una llamada internacional por cobrar a este número? Antes de conectar la llamada, dígame si tendré que pagar algo.","fr":"Pouvez-vous m’aider à appeler ce numéro à l’international en PCV ? Merci de me préciser les frais éventuels avant de me mettre en communication.","de":"Können Sie mir helfen, ein internationales R-Gespräch mit dieser Nummer zu führen? Bitte sagen Sie mir vorher, ob für mich Gebühren anfallen.","it":"Può aiutarmi a fare una chiamata internazionale a questo numero con addebito al destinatario? Prima di mettermi in linea, mi dica se ci sono costi a mio carico.","pt":"Pode me ajudar a fazer uma ligação internacional a cobrar para este número? Antes de completar a ligação, por favor me avise se houver algum custo para mim.","nl":"Kunt u mij helpen dit nummer in het buitenland te bellen op kosten van de ontvanger? Wilt u me vóór het doorverbinden vertellen of er voor mij kosten zijn?","ja":"この番号に国際コレクトコール（料金着信人払い）をかけたいのですが、手伝っていただけますか。こちらに料金がかかる場合は、つなぐ前に教えてください。","ko":"이 번호로 국제 수신자 부담 전화를 걸 수 있도록 도와주시겠어요? 제가 내야 할 요금이 있으면 연결 전에 알려 주세요.","zh":"请问您能帮我拨打这个国际号码，让接听方付费吗？如果我需要支付任何费用，请在接通前告诉我。","th":"ช่วยต่อสายไปต่างประเทศที่หมายเลขนี้โดยให้ผู้รับสายเป็นผู้จ่ายค่าโทรได้ไหม หากมีค่าใช้จ่ายที่ฉันต้องจ่าย กรุณาแจ้งก่อนต่อสาย"};
+const one=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+let language='en', current;
+const cards=all('article');
+function show(id,scroll){
+  current=cards.find(card=>card.id===id);
+  cards.forEach(card=>{
+    card.hidden=card!==current;
+    const text=card.querySelector('.request');
+    text.lang=language;
+    text.textContent=requests[language];
+  });
+  one('#result').hidden=!current;
+  one('.actions').hidden=!current;
+  all('[data-language]').forEach(button=>button.setAttribute('aria-pressed',String(button.lang===language)));
+  all('[data-desk]').forEach(button=>button.setAttribute('aria-pressed',String('desk-'+button.dataset.desk===current?.id)));
+  if(current && scroll) {one('#result').focus({preventScroll:true});one('#result').scrollIntoView();}
+}
+function restore(){
+  const [id,lang]=location.hash.slice(1).split('/');
+  language=Object.hasOwn(requests,lang)?lang:'en';
+  show(id,true);
+}
+function choose(id){
+  if(!id){show('',false);return;}
+  const hash='#'+id+'/'+language;
+  if(location.hash===hash) show(id,true);
+  else location.hash=hash;
+}
+all('[data-language]').forEach(button=>button.onclick=()=>{language=button.lang;choose(current?.id)});
+all('[data-desk]').forEach(button=>button.onclick=()=>choose('desk-'+button.dataset.desk));
+one('#change').onclick=()=>one('[data-language][aria-pressed=true]').focus();
+one('#print').onclick=()=>window.print();
+one('#save').onclick=()=>{
+  const output=document.documentElement.cloneNode(true);
+  output.querySelectorAll('script,main>header,.intro,#choices,.instructions,.actions,article[hidden]').forEach(n=>n.remove());
+  const blob=new Blob(['<!doctype html>'+output.outerHTML],{type:'text/html;charset=utf-8'});
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(blob);
+  link.download=current.id+'-'+language+'.html';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+window.addEventListener('hashchange',restore);
+restore();
+</script></body></html>
