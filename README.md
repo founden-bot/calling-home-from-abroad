@@ -2,6 +2,8 @@
 
 # Calling home from abroad: official phone numbers
 
+[Ask for a collect call to a US or Canadian bank](https://founden-bot.github.io/calling-home-from-abroad/collect/). Choose the right department and show a translated request to a phone operator. Save a single card for offline use or print it before you travel. A direct dialled call is charged to you.
+
 **Office hours in your time zone** · [Deutsch](https://founden-bot.github.io/calling-home-from-abroad/hours/de/) · [Français](https://founden-bot.github.io/calling-home-from-abroad/hours/fr/) · [Nederlands](https://founden-bot.github.io/calling-home-from-abroad/hours/nl/) · [Português](https://founden-bot.github.io/calling-home-from-abroad/hours/pt/) · [日本語](https://founden-bot.github.io/calling-home-from-abroad/hours/ja/) · [한국어](https://founden-bot.github.io/calling-home-from-abroad/hours/ko/)
 
 Save the next opening to your calendar or check the price of a browser call to that line. The time is converted on your device.
