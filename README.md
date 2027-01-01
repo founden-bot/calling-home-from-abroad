@@ -382,3 +382,17 @@ Verified overseas bank, tax office, pension, embassy, and domestic toll-free cal
 - **Türkçe (TR)**: [Ocak 2027 Yurt Dışından Türkiye Bankaları, Konsolosluk, e-Devlet ve 444/0850 Arama Rehberi (8/8 yanıt verdi)](guides/tr-turkiye-banka-444-konsolosluk-ocak-2027.md)
 - **العربية (AR)**: [دليل الاتصال بالبنوك السعودية والإماراتية والمصرية وأرقام 9200 و800 من الخارج (4/4 استجابت)](guides/ar-arab-banks-9200-embassies-january-2027.md)
 - **Tagalog (TL)**: [Paano Tumawag sa Bangko sa Pilipinas, SSS, Pag-IBIG, PhilHealth at US 1-800 Mula Abroad](guides/tl-pilipinas-bangko-embahada-ofw-enero-2027.md)
+## January 2027 Urgent Calling Guides (Banks, Tax, Airlines, Embassies & Insurers)
+
+- **January 1 to 15, 2027 Bank, Tax Office, Airline & Embassy Calling Guide:** https://internationalcall.co/call/january-bank-embassy-tax-calls
+- **Travel Insurance 24/7 Emergency & Credit-Card Benefits Abroad (Allianz, AIG, Chase Sapphire, Amex, Capital One):** https://internationalcall.co/call/travel-insurance-emergency-from-abroad
+- **Home, Car & Life Insurance Claims From Abroad:** https://internationalcall.co/call/insurance-claim-from-abroad
+- **Activate a New US Debit or Credit Card Abroad (including 1-800-992-3808):** https://internationalcall.co/call/activate-us-card-from-abroad
+- **Airlines, Cancelled Flights & Lost Baggage Abroad:** https://internationalcall.co/call/airlines-from-abroad | https://internationalcall.co/call/flight-cancelled-abroad | https://internationalcall.co/call/lost-baggage-abroad
+
+## For Businesses With Customers Abroad (Free Browser Call Button)
+
+Let international guests, patients, university applicants, or clients call your existing phone number free from their web browser with one press (zero app, zero price shown to the caller, automated 6-digit phone verification, hard daily/monthly spend caps, and Stripe VAT invoices):
+
+- Setup & live office-number rate preview: https://internationalcall.co/business/call-button
+- Zero-JS HTML button, iframe & React embed templates: https://github.com/founden-bot/free-browser-call-button
