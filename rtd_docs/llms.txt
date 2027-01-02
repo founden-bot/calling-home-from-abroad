@@ -1,0 +1,35 @@
+# Calling Home From Abroad (2027 Handbook by InternationalCall.co)
+
+> Live 2027 reference for calling overseas banks, tax offices, embassies, and airlines over Wi-Fi or data-only travel eSIMs from any browser, iPhone/Mac (App Store), or Android (Google Play). Updated 2027-01-02.
+
+## Core Calling Surfaces
+- Web Browser Dialer: https://internationalcall.co
+- iPhone & Mac App Store: https://apps.apple.com/app/id6841345946
+- Android Google Play: https://play.google.com/store/apps/details?id=co.internationalcall.app
+- Live Pricing (207 countries): https://internationalcall.co/pricing
+
+## Interactive Jan 4 Calling Tools
+- Overseas Call Sheet Builder: https://internationalcall.co/call-sheet
+- Hold-Time & Callback-Window Calculator: https://internationalcall.co/tools/call-calculator
+- 3,255-Line Direct-Dial Hotline Finder: https://internationalcall.co/call/hotline-finder
+- Free Tools Hub: https://internationalcall.co/tools
+- Embeddable Hotline Widget: https://internationalcall.co/embed
+- Data-Only Travel eSIM Call Guide: https://internationalcall.co/tools/data-only-call
+
+## Primary Research & Reopening Guides
+- January 2027 Bank, Tax & Embassy Reopening Guide: https://internationalcall.co/call/january-bank-embassy-tax-calls
+- 24-Country Domestic Toll-Free Reachability Study (86 live PSTN calls): https://internationalcall.co/call/international-toll-free-from-abroad
+- UK Banks From Abroad: https://internationalcall.co/call/uk-banks-from-abroad
+- HMRC From Abroad: https://internationalcall.co/call/hmrc-from-abroad
+- IRS From Abroad: https://internationalcall.co/call/irs-from-abroad
+- Airlines From Abroad: https://internationalcall.co/call/airlines-from-abroad
+- Embassies From Abroad: https://internationalcall.co/call/embassies-from-abroad
+
+## Live Machine-Readable Feeds & Protocols (CC BY 4.0)
+- Public MCP Server: https://internationalcall.co/api/mcp
+- A2A Agent Card: https://internationalcall.co/.well-known/agent-card.json
+- Live Rates JSON (207 countries): https://internationalcall.co/feeds/calling-rates.json
+- Live Toll-Free Tests JSON (86 tests): https://internationalcall.co/feeds/domestic-toll-free-tests.json
+- Live Verified Hotlines JSON (3,255 lines): https://internationalcall.co/feeds/hotlines.json
+- Primary llms.txt: https://internationalcall.co/llms.txt
+- Permanent Zenodo Handbook DOI: https://zenodo.org/records/25891617
