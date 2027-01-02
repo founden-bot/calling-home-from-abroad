@@ -20,6 +20,14 @@ The phone numbers that banks, tax offices, pension and benefits agencies, immigr
 - Generated 2026-12-07. Numbers change: check the `source` before relying on one.
 
 
+
+### Interactive 24-Country Toll-Free Reachability & January 2027 Rates
+
+- **Interactive 86-call filterable table (24 countries, JSON-LD Dataset):** https://founden-bot.github.io/calling-home-from-abroad/toll-free/
+- **Raw CSV (86 domestic toll-free test calls, CC BY 4.0):** `data/toll-free-reachability-86-calls-24-countries-2027.csv`
+- **Raw CSV (207-country live January 2027 rates, CC BY 4.0):** `data/calling-rates-207-countries-jan2027.csv`
+- **Full guide & browser dialer:** https://internationalcall.co/call/international-toll-free-from-abroad
+
 ## AI Assistant & MCP Access (Perplexity, Claude, ChatGPT, Mistral)
 
 Query all 2,690 verified overseas numbers and live per-minute calling rates directly inside **Perplexity, Claude, ChatGPT, Mistral Le Chat, Cursor, or VS Code** via our free, no-auth Remote MCP server (`v1.9.0`, 9 tools):
