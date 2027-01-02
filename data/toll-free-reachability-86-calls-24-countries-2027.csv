@@ -1,0 +1,87 @@
+country_iso2,number_tested,organisation,test_call_result
+DE,0800 330 1000,Telekom,answered
+DE,0800 172 1212,Vodafone,answered
+DE,0800 285 85 85,Techniker Krankenkasse (TK),answered
+DE,0800 4 5555 00,Bundesagentur für Arbeit,answered
+DE,0800 444 1000,ERGO Direkt,answered
+DE,0800 1000 4800,Deutsche Rentenversicherung,rang
+DE,0800 333 1010,BARMER,rang
+ES,900 40 40 90,CaixaBank,answered
+ES,900 102 801,BBVA,answered
+ES,900 105 115,ING,answered
+ES,900 225 235,Iberdrola,answered
+ES,800 760 909,Endesa,failed
+KR,1588-9999,KB국민은행,answered
+KR,1599-8000,신한은행,answered
+KR,1544-8000,신한은행,answered
+KR,1588-5000,우리은행,answered
+KR,1599-1111,하나은행,answered
+KR,1661-3000,NH농협은행,answered
+KR,1566-2566,IBK기업은행,answered
+KR,1588-8100,롯데카드,answered
+KR,1588-8700,삼성카드,answered
+KR,1577-6000,현대카드,answered
+KR,1577-1000,국민건강보험공단,answered
+TR,444 0 333,Garanti BBVA,answered
+TR,444 0 724,VakıfBank,answered
+TR,444 0 849,Türk Hava Yolları,answered
+TR,444 1 444,Türk Telekom,answered
+TR,0850 220 00 00,Ziraat Bankası,answered
+TR,0850 222 0 724,VakıfBank,answered
+TR,0850 222 0 800,DenizBank,answered
+TR,0850 333 0 849,Türk Hava Yolları,answered
+PL,800 302 302,PKO Bank Polski,answered
+PL,800 121 121,Inteligo,answered
+PL,801 331 331,Bank Millennium,answered
+PL,801 055 055,Krajowa Informacja Skarbowa (KIS),answered
+PL,801 300 800,mBank,answered
+BR,0800 729 0722,Banco do Brasil,answered
+BR,0800 887 1118,Azul,answered
+BR,0800 570 0022,Bradesco,refused
+AT,0800 20 444 00,Generali,answered
+AT,0800 664 100,A1,answered
+AT,0800 400 12 400,ASFINAG,answered
+BE,0800 55 800,Proximus,answered
+BE,0800 99 259,Beobank,answered
+CH,0800 800 800,Swisscom,answered
+HU,06 80 488 588,Raiffeisen Bank,answered
+HU,06 80 368 036,Konzuli Szolgálat,answered
+IE,1800 700 700,HSE,answered
+NO,800 80 000,Skatteetaten,answered
+SE,020-22 22 22,Telenor,answered
+SE,020-26 12 24,Skatteverket,failed
+BG,0700 14 802,НОИ,answered
+BG,0700 11 717,ОББ,answered
+MX,800 226 2663,BBVA,answered
+MX,800 623 2323,IMSS,answered
+MX,800 021 2345,Banamex,rang
+MX,800 021 4000,Aeroméxico,rang
+AR,0800 333 0303,BBVA Argentina,answered
+AR,0800 122 3700,Banco Supervielle,answered
+CL,600 660 0900,AFP Capital,answered
+CL,600 228 7786,AFP Cuprum,answered
+CL,800 072 072,AFP PlanVital,answered
+NZ,0800 55 80 08,StudyLink,answered
+NZ,0800 662 345,Milford,answered
+SA,920002470,Riyad Bank,answered
+SA,920028000,Alinma Bank,answered
+SA,800 116 0060,Arab National Bank,answered
+SA,800 123 0000,Bank Albilad,answered
+VN,1800 588 822,Techcombank,answered
+VN,1800 585 888,Sacombank,answered
+ZA,0860 123 000,Standard Bank,answered
+ZA,0860 999 911,Discovery Health,answered
+IT,803 164,INPS,failed
+IT,800 303 303,Intesa Sanpaolo,failed
+IT,800 90 96 96,Agenzia delle Entrate,failed
+IT,800 15 16 16,Nexi,failed
+JP,0120-919-456,三井住友カード,rang
+JP,0120-110-330,SMBC信託銀行 プレスティア,rang
+JP,0120-747-907,JALカード,rang
+JP,0120-860-777,三菱UFJ銀行,rang
+JP,0120-020-120,アメリカン・エキスプレス,rang
+JP,0570-070-735,三菱UFJ銀行,rang
+PE,0800 10 700,Banco de la Nación,failed
+PE,0800 11 434,AFP Profuturo,failed
+PE,0801 1 6000,Scotiabank Perú,failed
+PE,0801 18 010,AFP Prima,failed
