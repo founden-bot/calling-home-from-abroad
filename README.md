@@ -24,6 +24,7 @@ The phone numbers that banks, tax offices, pension and benefits agencies, immigr
 ### Interactive 24-Country Toll-Free Reachability & January 2027 Rates
 
 - **Interactive 86-call filterable table (24 countries, JSON-LD Dataset):** https://founden-bot.github.io/calling-home-from-abroad/toll-free/
+- **January 2027 Overseas Bank, Tax Office, Airline & Embassy Direct-Dial Directory (55 Verified Lines, CC BY 4.0):** https://founden-bot.github.io/calling-home-from-abroad/january-2027/
 - **Raw CSV (86 domestic toll-free test calls, CC BY 4.0):** `data/toll-free-reachability-86-calls-24-countries-2027.csv`
 - **Raw CSV (207-country live January 2027 rates, CC BY 4.0):** `data/calling-rates-207-countries-jan2027.csv`
 - **Full guide & browser dialer:** https://internationalcall.co/call/international-toll-free-from-abroad
