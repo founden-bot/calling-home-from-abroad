@@ -1,0 +1,14 @@
+site_name: Calling Home From Abroad (2027 Handbook)
+site_url: https://calling-home-from-abroad.readthedocs.io/
+site_description: Live 2027 reference for calling overseas banks, tax offices, embassies, and airlines from abroad over Wi-Fi or data-only travel eSIMs, published by InternationalCall.co.
+docs_dir: rtd_docs
+theme:
+  name: material
+  palette:
+    primary: blue
+nav:
+  - Overview: index.md
+  - Monday Jan 4 Call Sheet & Calculator: january-4-call-sheet.md
+  - 24-Country Toll-Free Study: toll-free-abroad.md
+  - iPhone, Mac & Android Apps: mobile-apps.md
+  - MCP Server, A2A & Live Feeds: mcp-and-feeds.md
