@@ -1,3 +1,5 @@
+> **January 2027 US/UK/EU Urgent Calling Guide (Updated Jan 2, 2027):** [Bank Fraud Lines, HMRC Jan 31 Self Assessment (+44 161 931 9070), HealthCare.gov Jan 15 (1-800-318-2596), IRS, EU Tax Offices, Winter Airline Rebooking & 24/7 Consulates](https://github.com/founden-bot/calling-home-from-abroad/blob/main/docs/january-2027-us-uk-eu-bank-tax-airline-consulate-guide.md) | **Live Browser Dialer & Rates:** https://internationalcall.co/call/january-bank-embassy-tax-calls | **$25-$100 Credit Bundles:** https://internationalcall.co/bundles
+
 > **Live Open-Data Holiday Calling & eSIM Portal (GitHub Pages):** https://founden-bot.github.io/international-calling-rates-2026/ | **AP News (Dec 21, 2026):** https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0 | **YouTube Guides:** https://www.youtube.com/@internationalcallco
 
 # Calling home from abroad: official phone numbers
