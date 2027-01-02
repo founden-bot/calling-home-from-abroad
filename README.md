@@ -409,3 +409,5 @@ Let international guests, patients, university applicants, or clients call your 
 
 - Setup & live office-number rate preview: https://internationalcall.co/business/call-button
 - Zero-JS HTML button, iframe & React embed templates: https://github.com/founden-bot/free-browser-call-button
+
+- **Interactive Call-Cost, Hold-Time & Callback-Window Calculator (207 countries + verified office hours + .ics calendar reminders):** https://internationalcall.co/tools/call-calculator (All free tools: https://internationalcall.co/tools)
