@@ -5,7 +5,7 @@
 Every January, travelers, expats, snowbirds, and international students face four urgent phone bottlenecks where WhatsApp, FaceTime, and free Microsoft Teams cannot connect (and Microsoft retired Skype on May 5, 2025):
 
 1. **US, UK & EU Bank Fraud and Blocked Card Desks (24/7)**
-2. **January 2027 Tax & Health Enrollment Deadlines** (UK HMRC Self Assessment Jan 31, US HealthCare.gov Jan 15, US IRS International, Dutch Belastingdienst, France Impots Non-Residents, Spain AEAT, Italy Agenzia delle Entrate, Ireland Revenue, Canada CRA, Australia ATO)
+2. **January 2027 Tax & Health Enrollment Deadlines** (UK HMRC Self Assessment Jan 31, US HealthCare.gov Jan 31, US IRS International, Dutch Belastingdienst, France Impots Non-Residents, Spain AEAT, Italy Agenzia delle Entrate, Ireland Revenue, Canada CRA, Australia ATO)
 3. **Winter Airline Cancellations, Rebooking & Delayed Baggage Desks**
 4. **24/7 Foreign Ministry Consular & Embassy Emergency Lines**
 
@@ -37,7 +37,7 @@ Calling from a foreign mobile SIM or carrier roaming pass can cost **$1.79 to $4
 |---|---|---|---|---|
 | **HMRC Self Assessment** | UK | **Jan 31, 2027** online filing & payment deadline (last weekday: Fri Jan 29) | `+44 161 931 9070` | [HMRC Self Assessment Guide](https://internationalcall.co/call/hmrc-self-assessment-from-abroad) |
 | **HMRC General / Online Services** | UK | Reopens Mon Jan 4, 2027 | `+44 135 535 9022` | [HMRC From Abroad](https://internationalcall.co/call/hmrc-from-abroad) |
-| **HealthCare.gov Marketplace** | US | **Jan 15, 2027** Open Enrollment close | `1-800-318-2596` | [HealthCare.gov From Abroad](https://internationalcall.co/call/health-insurance-marketplace-from-abroad) |
+| **HealthCare.gov Marketplace** | US | **Jan 31, 2027** Open Enrollment close (extended from Jan 15) | `1-800-318-2596` | [HealthCare.gov From Abroad](https://internationalcall.co/call/health-insurance-marketplace-from-abroad) |
 | **IRS International Taxpayer Service** | US | Closed Jan 1 & Jan 18 (MLK Day) | `+1 267-941-1000` | [IRS From Abroad](https://internationalcall.co/call/irs-from-abroad) |
 | **IRS EIN International Line** | US | Mon-Fri 6am-11pm ET | `+1 267-941-1099` | [IRS EIN From Abroad](https://internationalcall.co/call/irs-ein-from-abroad) |
 | **Belastingdienst (BelastingTelefoon Buitenland)** | Netherlands | Reopens Jan 2 / Jan 4 | `+31 555 385 385` | [Belastingdienst From Abroad](https://internationalcall.co/call/belastingdienst-from-abroad) |
